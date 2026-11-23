@@ -1,24 +1,24 @@
 # Multi-agent tasks: which coding agent
 
-Which engine, model and reasoning effort to send a job to, and the fallback. Generated 2026-11-21 UTC, rebuilt about weekly; source snapshots 2026-11-21 to 2026-11-21; own jobs: the 28 days before. First choices changed since 2026-11-13: agentic claude-haiku-5.5 -> claude-sonnet-5.5; coding / review Claude Code / claude-sonnet-5.5 -> Codex CLI / gpt-6.2-sol; coding / multilang Codex CLI / gpt-6.1-sol -> none; and 3 more (/bench.json `changes`).
+Which engine, model and reasoning effort to send a job to, and the fallback. Generated 2026-11-23 UTC, rebuilt about weekly; source snapshots 2026-11-23 to 2026-11-23; own jobs: the 28 days before. First choices changed since 2026-11-17: agentic claude-haiku-5.5 -> claude-sonnet-5.5; coding / review Claude Code / claude-sonnet-5.5 -> Codex CLI / gpt-6.2-sol; agentic / terminal claude-sonnet-5.5 -> claude-opus-5.5.
 
 For task class X, use the first choice; if it cannot run right now, the next fallback, in the order listed. The order is the ranking: with few own jobs, the evidence and tie rules can put a lower score first. A `class / kind` row ranks one kind of coding or agentic work; prefer it when the task clearly fits. score 0-1 (cheaper wins when quality is close); $-$$$$ = list-price cost tier; evidence = own jobs in 28 days; proven = at least 5; probation = a new model version counting its predecessor's jobs and public scores for 28 days; effort = the reasoning effort to run at, lowest to highest low, medium, high, xhigh, max (a fallback's follows its cost tier; '(config)' = the CLI's own config; '· source' = moved by a leaderboard gap of 0.03+).
 
 | class | first choice | effort | fallbacks | score | evidence | status |
 |---|---|---|---|---|---|---|
-| coding | Claude Code / claude-sonnet-5.5 $$$ | medium | Codex CLI / gpt-6.2-sol $$$ xhigh (config) (0.78); Claude Code / claude-opus-5.5 $$$$ medium (0.70) | 0.81 | 79 | proven |
-| coding / bugfix | Claude Code / claude-sonnet-5.5 $$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.45); Claude Code / claude-fable-5.2 $$$$ medium (0.35) | 0.62 | 25 | proven |
-| coding / features | Claude Code / claude-sonnet-5.5 $$$ | medium | Antigravity CLI / gemini-4-neon $$$$ high (0.71); Claude Code / claude-opus-5.5 $$$$ medium (0.63) | 0.77 | 11 | proven |
-| coding / frontend | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.58); Antigravity CLI / claude-opus-5.5 $$$$ high (0.70) | 0.65 | 8 | probation |
-| coding / review | Codex CLI / gpt-6.2-sol $$$ | xhigh (config) | Claude Code / claude-sonnet-5.5 $$$ medium (0.54); Claude Code / claude-fable-5.2 $$$$ medium (0.48) | 0.61 | 13 | proven |
-| agentic | Claude Code / claude-sonnet-5.5 $$$ | medium | Claude Code / claude-haiku-5.5 $ high (0.71); Claude Code / claude-fable-5.2 $$$$ medium (0.66) | 0.69 | 65 | proven |
-| agentic / terminal | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-haiku-5.5 $ high (0.67); Claude Code / claude-sonnet-5.5 $$$ medium (0.63) | 0.72 | 4 | unproven |
+| coding | Claude Code / claude-sonnet-5.5 $$$ | medium | Codex CLI / gpt-6.2-sol $$$ xhigh (config) (0.83); Claude Code / claude-opus-5.5 $$$$ medium (0.71) | 0.85 | 84 | proven |
+| coding / bugfix | Claude Code / claude-sonnet-5.5 $$$ | medium | Codex CLI / gpt-6.2-sol $$$ xhigh (config) (0.55); Claude Code / claude-opus-5.5 $$$$ medium (0.48) | 0.67 | 25 | proven |
+| coding / features | Claude Code / claude-sonnet-5.5 $$$ | medium | Antigravity CLI / gemini-4-neon $$$$ high (0.70); Claude Code / claude-opus-5.5 $$$$ medium (0.62) | 0.78 | 11 | proven |
+| coding / frontend | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.59); Antigravity CLI / claude-opus-5.5 $$$$ high (0.69) | 0.65 | 8 | probation |
+| coding / review | Codex CLI / gpt-6.2-sol $$$ | xhigh (config) | Claude Code / claude-sonnet-5.5 $$$ medium (0.66); Claude Code / claude-fable-5.2 $$$$ medium (0.52) | 0.63 | 20 | proven |
+| agentic | Claude Code / claude-sonnet-5.5 $$$ | medium | Claude Code / claude-haiku-5.5 $ high (0.70); Claude Code / claude-fable-5.2 $$$$ medium (0.68) | 0.68 | 76 | proven |
+| agentic / terminal | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-haiku-5.5 $ high (0.67); Claude Code / claude-sonnet-5.5 $$$ medium (0.64) | 0.72 | 4 | unproven |
 | agentic / data | Claude Code / claude-sonnet-5.5 $$$ | medium | - | 0.50 | 2 | unproven |
-| agentic / browser | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-fable-5.2 $$$$ medium (0.42) | 0.57 | 1 | unproven |
-| agentic / tools | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-fable-5.2 $$$$ medium (0.57); Antigravity CLI / gemini-4-neon $$$$ high (0.60) | 0.55 | 5 | proven |
-| research | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-sonnet-5.5 $$$ medium (0.57); Grok CLI / grok-4.7 $$$ medium (config) (0.53) | 0.74 | 35 | probation |
-| reading | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-sonnet-5.5 $$$ medium (0.60); Claude Code / claude-opus-5.5 $$$$ medium (0.54) | 0.71 | 47 | probation |
-| writing | Antigravity CLI / gemini-4-argon $$$ | high | Claude Code / claude-fable-5.2 $$$$ medium (0.73); Claude Code / claude-opus-5.5 $$$$ medium (0.68) | 0.82 | 14 | proven |
+| agentic / browser | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-fable-5.2 $$$$ medium (0.42) | 0.57 | 2 | unproven |
+| agentic / tools | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-fable-5.2 $$$$ medium (0.57); Antigravity CLI / gemini-4-neon $$$$ high (0.58) | 0.55 | 5 | proven |
+| research | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-sonnet-5.5 $$$ medium (0.58); Grok CLI / grok-4.7 $$$ medium (config) (0.53) | 0.73 | 33 | probation |
+| reading | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.56); Claude Code / claude-sonnet-5.5 $$$ medium (0.58) | 0.71 | 41 | probation |
+| writing | Antigravity CLI / gemini-4-argon $$$ | high | Claude Code / claude-fable-5.2 $$$$ medium (0.72); Claude Code / claude-sonnet-5.5 $$$ medium (0.66) | 0.82 | 13 | proven |
 
 Kinds: bugfix = finding and fixing defects in existing code; features = new features, tools and restructuring; frontend = web pages, UI components and styling; review = code review, audits and tests; terminal = shell, installs, configuration, server upkeep; data = data processing and one-off scripts; browser = driving web pages and forms; tools = multi-step work through APIs and tool connectors.
 
@@ -36,10 +36,10 @@ Is a higher effort worth it? One step up in effort: Artificial Analysis Intellig
 | gemini-4-neon | +10.8 / 2.6x | - | +4.7 / 2.0x | +1.8 / 1.7x | - |
 
 Own jobs of one model at two effort levels, per class. Not a controlled test: the effort was chosen per job. What the leaderboards gain per level: /bench.json `classes.X.effort_evidence`. No source gives tokens per level.
-- coding: Claude Opus 5.5 in Claude Code: 138 of 217 finished cleanly at medium, 42 of 46 at high.
-- agentic: Claude Opus 5.5 in Claude Code: 12 of 26 finished cleanly at medium, 8 of 8 at high.
-- research: GPT-6.1 Sol in Codex CLI: 11 of 11 finished cleanly at medium, 29 of 30 at high.
-- reading: Claude Opus 5.5 in Claude Code: 20 of 23 finished cleanly at medium, 94 of 112 at high.
-- writing: Claude Sonnet 5.5 in Claude Code: 16 of 18 finished cleanly at medium, 17 of 18 at high.
+- coding: Claude Opus 5.5 in Claude Code: 205 of 363 finished cleanly at medium, 40 of 44 at high.
+- agentic: Claude Opus 5.5 in Claude Code: 17 of 34 finished cleanly at medium, 9 of 9 at high.
+- research: GPT-6.1 Sol in Codex CLI: 12 of 12 finished cleanly at medium, 31 of 32 at high.
+- reading: Claude Opus 5.5 in Claude Code: 20 of 24 finished cleanly at medium, 96 of 117 at high.
+- writing: Claude Sonnet 5.5 in Claude Code: 19 of 23 finished cleanly at medium, 10 of 11 at high.
 
 Where a number comes from (/bench.json): `classes.X.first_choice.inputs` (a score's inputs, each public metric with its source and link), `sources` (snapshot dates), `method.fields` (definitions).
