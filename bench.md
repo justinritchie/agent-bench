@@ -1,21 +1,21 @@
 # Multi-agent tasks: which coding agent
 
-Which engine, model and reasoning effort to send a job to, and the fallback. Generated 2026-12-12 UTC, rebuilt about weekly; source snapshots 2026-12-07 to 2026-12-12; own jobs: the 28 days before. First choices changed since 2026-11-30: agentic Claude Code / claude-haiku-5.5 -> Codex CLI / gpt-6.2-sol; writing gemini-4-argon -> gemini-4-carbon; coding / bugfix Claude Code / claude-sonnet-5.5 -> Codex CLI / gpt-6.2-sol; and 5 more (/bench.json `changes`).
+Which engine, model and reasoning effort to send a job to, and the fallback. Generated 2026-12-14 UTC, rebuilt about weekly; source snapshots 2026-12-14 to 2026-12-14; own jobs: the 28 days before. First choices changed since 2026-12-07: coding Claude Code / claude-sonnet-5.5 -> Codex CLI / gpt-6.2-sol; agentic Claude Code / claude-fable-5.2 -> Codex CLI / gpt-6.2-sol; writing Claude Code / claude-fable-5.2 -> Antigravity CLI / gemini-4-carbon; and 3 more (/bench.json `changes`).
 
 For task class X, use the first choice; if it cannot run right now, the next fallback, in the order listed. The order is the ranking: with few own jobs, the evidence and tie rules can put a lower score first. A `class / kind` row ranks one kind of coding or agentic work; prefer it when the task clearly fits. score 0-1 (cheaper wins when quality is close); $-$$$$ = list-price cost tier; evidence = own jobs in 28 days; proven = at least 5; probation = a new model version counting its predecessor's jobs and public scores for 28 days; effort = the reasoning effort to run at, lowest to highest low, medium, high, xhigh, max (a fallback's follows its cost tier; '(config)' = the CLI's own config; '· source' = moved by a leaderboard gap of 0.03+).
 
 | class | first choice | effort | fallbacks | score | evidence | status |
 |---|---|---|---|---|---|---|
-| coding | Codex CLI / gpt-6.2-sol $$$ | medium | Claude Code / claude-sonnet-5.5 $$$ medium (0.81); Codex CLI / gpt-6.3-astra $$$$ medium (0.79) | 0.83 | 104 | proven |
+| coding | Codex CLI / gpt-6.2-sol $$$ | medium | Codex CLI / gpt-6.3-astra $$$$ medium (0.82); Claude Code / claude-sonnet-5.5 $$$ medium (0.79) | 0.81 | 104 | proven |
 | coding / bugfix | Codex CLI / gpt-6.2-sol $$$ | medium | Claude Code / claude-sonnet-5.5 $$$ medium (0.58); Grok CLI / grok-4.7 $$$ medium (config) (0.38) | 0.59 | 11 | proven |
 | coding / features | Antigravity CLI / gemini-4-carbon $$$$ | high | Antigravity CLI / gemini-4-neon $$$$ high (0.67); Claude Code / claude-opus-5.5 $$$$ medium (0.50) | 0.69 | 0 | unproven |
-| coding / frontend | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-fable-5.2 $$$$ medium (0.65); Antigravity CLI / claude-opus-5.5 $$$$ high (0.67) | 0.67 | 4 | unproven |
+| coding / frontend | Codex CLI / gpt-6.3-astra $$$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.52); Claude Code / claude-fable-5.2 $$$$ medium (0.50) | 0.68 | 1 | unproven |
 | coding / review | Codex CLI / gpt-6.2-sol $$$ | medium | Antigravity CLI / gemini-4-neon $$$$ high (0.63); Codex CLI / gpt-6.3-astra $$$$ medium (0.60) | 0.74 | 57 | proven |
-| agentic | Codex CLI / gpt-6.2-sol $$$ | medium | Claude Code / claude-sonnet-5.5 $$$ medium (0.65); Claude Code / claude-fable-5.2 $$$$ medium (0.62) | 0.71 | 22 | proven |
-| agentic / terminal | Claude Code / claude-opus-5.5 $$$$ | medium | Claude Code / claude-fable-5.2 $$$$ medium (0.65); Claude Code / claude-sonnet-5.5 $$$ medium (0.67) | 0.67 | 0 | unproven |
+| agentic | Codex CLI / gpt-6.2-sol $$$ | medium | Claude Code / claude-sonnet-5.5 $$$ medium (0.64); Claude Code / claude-fable-5.2 $$$$ medium (0.61) | 0.67 | 22 | proven |
+| agentic / terminal | Codex CLI / gpt-6.3-astra $$$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.65); Claude Code / claude-fable-5.2 $$$$ medium (0.63) | 0.64 | 0 | unproven |
 | agentic / data | Codex CLI / gpt-6.2-sol $$$ | medium | - | 0.50 | 2 | unproven |
 | agentic / browser | Claude Code / claude-sonnet-5.5 $$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.42) | 0.57 | 1 | unproven |
-| agentic / tools | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.59); Antigravity CLI / claude-opus-5.5 $$$$ high (0.58) | 0.65 | 0 | unproven |
+| agentic / tools | Claude Code / claude-fable-5.2 $$$$ | medium | Claude Code / claude-opus-5.5 $$$$ medium (0.60); Antigravity CLI / claude-opus-5.5 $$$$ high (0.60) | 0.65 | 0 | unproven |
 | research | Claude Code / claude-fable-5.2 $$$$ | medium | Antigravity CLI / gemini-4-neon $$$$ high (0.65); Claude Code / claude-opus-5.5 $$$$ medium (0.54) | 0.69 | 13 | proven |
 | reading | Claude Code / claude-fable-5.2 $$$$ | medium | Codex CLI / gpt-6.2-sol $$$ medium (0.61); Antigravity CLI / gemini-4-neon $$$$ high (0.52) | 0.79 | 13 | proven |
 | writing | Antigravity CLI / gemini-4-carbon $$$$ | high | Claude Code / claude-fable-5.2 $$$$ medium (0.60); Claude Code / claude-opus-5.5 $$$$ medium (0.63) | 0.67 | 0 | unproven |
@@ -37,7 +37,7 @@ Is a higher effort worth it? One step up in effort: Artificial Analysis Intellig
 
 Own jobs of one model at two effort levels, per class. Not a controlled test: the effort was chosen per job. What the leaderboards gain per level: /bench.json `classes.X.effort_evidence`. No source gives tokens per level.
 - coding: Claude Opus 5.5 in Claude Code: 9 of 148 finished cleanly at medium, 2 of 36 at high.
-- agentic: GPT-6.1 Sol in Codex CLI: 9 of 9 finished cleanly at medium, 27 of 29 at high.
+- agentic: GPT-6.1 Sol in Codex CLI: 9 of 9 finished cleanly at medium, 20 of 22 at high.
 - research: GPT-6.2 Sol in Codex CLI: 13 of 14 finished cleanly at medium, 5 of 6 at high.
 - reading: Claude Opus 5.5 in Claude Code: 1 of 25 finished cleanly at medium, 7 of 44 at high.
 - writing: not enough data (no model has 5 or more jobs at each of two effort levels).

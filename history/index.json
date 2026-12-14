@@ -142,5 +142,17 @@
   "path": "/history/2026-12-12.json",
   "schema_version": 11,
   "generated_at": "2026-12-12T23:52:36+00:00"
+ },
+ {
+  "date": "2026-12-13",
+  "path": "/history/2026-12-13.json",
+  "schema_version": 11,
+  "generated_at": "2026-12-13T07:08:29+00:00"
+ },
+ {
+  "date": "2026-12-14",
+  "path": "/history/2026-12-14.json",
+  "schema_version": 11,
+  "generated_at": "2026-12-14T14:12:23+00:00"
  }
 ]

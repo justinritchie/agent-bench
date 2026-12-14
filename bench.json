@@ -1,23 +1,23 @@
 {
  "schema_version": 11,
- "generated_at": "2026-12-12T23:52:36+00:00",
+ "generated_at": "2026-12-14T14:12:23+00:00",
  "title": "Multi-agent tasks: which coding agent",
  "data_dates": {
-  "generated_at": "2026-12-12T23:52:36+00:00",
-  "sources_oldest": "2026-12-07",
-  "sources_newest": "2026-12-12",
+  "generated_at": "2026-12-14T14:12:23+00:00",
+  "sources_oldest": "2026-12-14",
+  "sources_newest": "2026-12-14",
   "own_jobs_window_days": 28,
-  "own_jobs_window_end": "2026-12-12",
+  "own_jobs_window_end": "2026-12-14",
   "rebuilt": "about weekly",
   "history": "/history/index.json"
  },
  "how_to_use": "For task class X use classes.X.first_choice; if it cannot run right now, take the next entry in fallbacks. For coding and agentic work, use classes.X.subclasses.Y instead when the task is clearly kind Y. Take entries in the order listed: the order is the ranking. With few own jobs, the evidence and tie rules can put a lower score first. Field definitions: method.fields. The short form of this file is /bench.md.",
  "changes": {
-  "compared_to": "2026-11-30",
+  "compared_to": "2026-12-07",
   "first_choice": [
    {
     "class": "coding",
-    "kind": "bugfix",
+    "kind": null,
     "from": {
      "engine": "claude",
      "model": "claude-sonnet-5.5"
@@ -35,8 +35,8 @@
      "model": "claude-fable-5.2"
     },
     "to": {
-     "engine": "claude",
-     "model": "claude-opus-5.5"
+     "engine": "codex",
+     "model": "gpt-6.3-astra"
     }
    },
    {
@@ -53,7 +53,7 @@
     "kind": null,
     "from": {
      "engine": "claude",
-     "model": "claude-haiku-5.5"
+     "model": "claude-fable-5.2"
     },
     "to": {
      "engine": "codex",
@@ -65,43 +65,19 @@
     "kind": "terminal",
     "from": {
      "engine": "claude",
-     "model": "claude-sonnet-5.5"
-    },
-    "to": {
-     "engine": "claude",
      "model": "claude-opus-5.5"
-    }
-   },
-   {
-    "class": "agentic",
-    "kind": "data",
-    "from": {
-     "engine": "claude",
-     "model": "claude-sonnet-5.5"
     },
     "to": {
      "engine": "codex",
-     "model": "gpt-6.2-sol"
-    }
-   },
-   {
-    "class": "agentic",
-    "kind": "browser",
-    "from": {
-     "engine": "claude",
-     "model": "claude-opus-5.5"
-    },
-    "to": {
-     "engine": "claude",
-     "model": "claude-sonnet-5.5"
+     "model": "gpt-6.3-astra"
     }
    },
    {
     "class": "writing",
     "kind": null,
     "from": {
-     "engine": "agy",
-     "model": "gemini-4-argon"
+     "engine": "claude",
+     "model": "claude-fable-5.2"
     },
     "to": {
      "engine": "agy",
@@ -251,7 +227,6 @@
     "glm-5.2",
     "glm-5p3",
     "glm-5p3-flash",
-    "gpt-5-mini",
     "gpt-5.1",
     "gpt-5.2",
     "gpt-5.3-codex",
@@ -696,7 +671,7 @@
  "cost_curve": {
   "source": "aa-intelligence",
   "index_version": 5,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "series": [
    {
     "model": "claude-fable-5.2",
@@ -1113,7 +1088,7 @@
   ]
  },
  "cost_chart": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "points": [
    {
     "model": "gpt-6.2-sol",
@@ -1144,6 +1119,36 @@
     "level": "max",
     "index": 57.0,
     "cost_per_task": 1.01
+   },
+   {
+    "model": "gpt-6.3-astra",
+    "level": "low",
+    "index": 43.0,
+    "cost_per_task": 0.39
+   },
+   {
+    "model": "gpt-6.3-astra",
+    "level": "medium",
+    "index": 57.0,
+    "cost_per_task": 1.01
+   },
+   {
+    "model": "gpt-6.3-astra",
+    "level": "high",
+    "index": 61.0,
+    "cost_per_task": 1.95
+   },
+   {
+    "model": "gpt-6.3-astra",
+    "level": "xhigh",
+    "index": 62.0,
+    "cost_per_task": 2.74
+   },
+   {
+    "model": "gpt-6.3-astra",
+    "level": "max",
+    "index": 64.0,
+    "cost_per_task": 6.13
    },
    {
     "model": "claude-sonnet-5.5",
@@ -1306,36 +1311,6 @@
     "level": "max",
     "index": 37.0,
     "cost_per_task": 1.87
-   },
-   {
-    "model": "gpt-6.3-astra",
-    "level": "low",
-    "index": 43.0,
-    "cost_per_task": 0.39
-   },
-   {
-    "model": "gpt-6.3-astra",
-    "level": "medium",
-    "index": 57.0,
-    "cost_per_task": 1.01
-   },
-   {
-    "model": "gpt-6.3-astra",
-    "level": "high",
-    "index": 61.0,
-    "cost_per_task": 1.95
-   },
-   {
-    "model": "gpt-6.3-astra",
-    "level": "xhigh",
-    "index": 62.0,
-    "cost_per_task": 2.74
-   },
-   {
-    "model": "gpt-6.3-astra",
-    "level": "max",
-    "index": 64.0,
-    "cost_per_task": 6.13
    },
    {
     "model": "grok-4.7",
@@ -1551,92 +1526,80 @@
    }
   ],
   "previous": {
-   "build": "2026-11-30",
-   "as_of": "2026-11-30",
+   "build": "2026-12-07",
+   "as_of": "2026-12-07",
    "frontier": [
     {
      "model": "claude-haiku-5.5",
      "level": "low",
-     "index": 18.6,
+     "index": 19.0,
      "cost_per_task": 0.0438
     },
     {
      "model": "claude-haiku-5.5",
      "level": "medium",
-     "index": 24.6,
+     "index": 25.0,
      "cost_per_task": 0.0918
     },
     {
-     "model": "claude-haiku-5.5",
-     "level": "high",
-     "index": 30.0,
-     "cost_per_task": 0.1586
-    },
-    {
      "model": "gpt-6.1-sol",
      "level": "low",
-     "index": 34.8,
-     "cost_per_task": 0.1615
+     "index": 35.0,
+     "cost_per_task": 0.16
     },
     {
      "model": "gpt-6.2-sol",
      "level": "low",
-     "index": 40.6,
-     "cost_per_task": 0.1836
+     "index": 41.0,
+     "cost_per_task": 0.18
     },
     {
      "model": "gpt-6.1-sol",
      "level": "medium",
-     "index": 46.3,
-     "cost_per_task": 0.3594
+     "index": 46.0,
+     "cost_per_task": 0.36
     },
     {
      "model": "gpt-6.2-sol",
      "level": "medium",
-     "index": 52.4,
-     "cost_per_task": 0.4061
+     "index": 52.0,
+     "cost_per_task": 0.41
     },
     {
      "model": "gpt-6.2-sol",
      "level": "high",
-     "index": 54.8,
-     "cost_per_task": 0.5636
+     "index": 55.0,
+     "cost_per_task": 0.56
     },
     {
      "model": "gpt-6.2-sol",
      "level": "xhigh",
-     "index": 55.6,
-     "cost_per_task": 0.648
+     "index": 56.0,
+     "cost_per_task": 0.65
     },
     {
      "model": "gpt-6.2-sol",
      "level": "max",
-     "index": 57.3,
-     "cost_per_task": 1.0144
+     "index": 57.0,
+     "cost_per_task": 1.01
     },
     {
      "model": "gpt-6.2-astra",
      "level": "high",
-     "index": 60.3,
-     "cost_per_task": 2.0739
+     "index": 60.0,
+     "cost_per_task": 2.07
     },
     {
      "model": "gpt-6.2-astra",
      "level": "xhigh",
-     "index": 61.8,
-     "cost_per_task": 2.5211
-    },
-    {
-     "model": "gpt-6.2-astra",
-     "level": "max",
-     "index": 62.2,
-     "cost_per_task": 3.9979
+     "index": 62.0,
+     "cost_per_task": 2.52
     },
     {
      "model": "claude-fable-5.2",
      "level": "max",
-     "index": 64.8,
-     "cost_per_task": 26.5386
+     "index": 65.0,
+     "cost_per_task": 26.54
     }
    ]
   }
@@ -1663,8 +1626,8 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 0.8,
-   "as_of": "2026-12-07",
-   "models_covered": 10,
+   "as_of": "2026-12-14",
+   "models_covered": 11,
    "unit": "%",
    "group": "coding",
    "lower_is_better": false,
@@ -1690,7 +1653,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 0.8,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "%",
    "group": "coding",
@@ -1717,7 +1680,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 0.8,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "%",
    "group": "coding",
@@ -1742,7 +1705,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "index",
    "group": "coding",
@@ -1767,7 +1730,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 11,
    "unit": "Arena score",
    "group": "coding",
@@ -1792,8 +1755,8 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
-   "models_covered": 11,
+   "as_of": "2026-12-14",
+   "models_covered": 12,
    "unit": "Arena score",
    "group": "coding",
    "lower_is_better": false,
@@ -1817,7 +1780,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "IPS score",
    "group": "coding",
@@ -1842,7 +1805,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "index",
    "group": "agentic",
@@ -1869,8 +1832,8 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
-   "models_covered": 10,
+   "as_of": "2026-12-14",
+   "models_covered": 11,
    "unit": "IPS score",
    "group": "agentic",
    "lower_is_better": false,
@@ -1896,7 +1859,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "IPS score",
    "group": "agentic",
@@ -1923,7 +1886,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "IPS score",
    "group": "agentic",
@@ -1948,8 +1911,8 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
-   "models_covered": 10,
+   "as_of": "2026-12-14",
+   "models_covered": 11,
    "unit": "IPS score",
    "group": "agentic",
    "lower_is_better": false,
@@ -1975,8 +1938,8 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
-   "models_covered": 10,
+   "as_of": "2026-12-14",
+   "models_covered": 11,
    "unit": "IPS score",
    "group": "agentic",
    "lower_is_better": false,
@@ -2002,8 +1965,8 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
-   "models_covered": 10,
+   "as_of": "2026-12-14",
+   "models_covered": 11,
    "unit": "IPS score",
    "group": "agentic",
    "lower_is_better": false,
@@ -2027,7 +1990,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "score",
    "group": "research",
@@ -2052,7 +2015,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 3,
    "unit": "Arena score",
    "group": "research",
@@ -2077,7 +2040,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 2,
    "unit": "Arena score",
    "group": "reading",
@@ -2102,7 +2065,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 11,
    "unit": "Arena score",
    "group": "writing",
@@ -2127,7 +2090,7 @@
    "weight": "public 0.45",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "models_covered": 11,
    "unit": "Arena score",
    "group": "writing",
@@ -2150,7 +2113,7 @@
    "weight": "not in the score",
    "in_score": false,
    "harness_factor": 1.0,
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-14",
    "models_covered": 11,
    "unit": "index",
    "group": "overall",
@@ -2173,7 +2136,7 @@
    "weight": "speed 0.15, not counted yet",
    "in_score": false,
    "harness_factor": 1.0,
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-14",
    "models_covered": 0,
    "unit": "tok/s",
    "group": "speed and cost",
@@ -2202,8 +2165,8 @@
    "weight": "cost 0.15",
    "in_score": true,
    "harness_factor": 1.0,
-   "as_of": "2026-12-07",
-   "models_covered": 11,
+   "as_of": "2026-12-14",
+   "models_covered": 12,
    "unit": "$/M tokens",
    "group": "speed and cost",
    "lower_is_better": true,
@@ -2254,22 +2217,22 @@
     "engine_name": "Codex CLI",
     "model": "gpt-6.2-sol",
     "model_display": "GPT-6.2 Sol",
-    "priority": 0.8325,
+    "priority": 0.8145,
     "status": [
      "proven"
     ],
     "rank_rule": "tie",
     "tie_broken": true,
     "inputs": {
-     "public_norm": 0.921,
+     "public_norm": 0.881,
      "public_default": false,
      "public_metrics": {
       "terminal_bench_4_accuracy": {
        "source": "terminal-bench",
        "level": "max",
        "score": 61.52,
-       "norm": 0.921,
-       "norm_before_discount": 0.921,
+       "norm": 0.881,
+       "norm_before_discount": 0.881,
        "harness_relation": "own",
        "harness_factor": 1.0,
        "leaderboard_name": "GPT-6.2 Sol (max)",
@@ -2295,26 +2258,71 @@
    },
    "fallbacks": [
     {
+     "engine": "codex",
+     "engine_name": "Codex CLI",
+     "model": "gpt-6.3-astra",
+     "model_display": "GPT-6.3 Astra",
+     "priority": 0.8237,
+     "status": [
+      "probation"
+     ],
+     "successor_of": "gpt-6.2-astra",
+     "rank_rule": null,
+     "tie_broken": false,
+     "inputs": {
+      "public_norm": 1.0,
+      "public_default": false,
+      "public_metrics": {
+       "terminal_bench_4_accuracy": {
+        "source": "terminal-bench",
+        "level": "max",
+        "score": 68.18,
+        "norm": 1.0,
+        "norm_before_discount": 1.0,
+        "harness_relation": "own",
+        "harness_factor": 1.0,
+        "leaderboard_name": "GPT-6.3 Astra (max)",
+        "harness": "Codex",
+        "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json"
+       }
+      },
+      "own_success": 0.667,
+      "own_jobs": 12,
+      "own_success_rate": 0.667,
+      "own_success_default": false,
+      "own_median_minutes": 3.0,
+      "speed_rank": 1.0,
+      "speed_source": "own median minutes",
+      "cost_rank": 0.38,
+      "cost_source": "own jobs",
+      "cost_default": false,
+      "cost_tier": "$$$$",
+      "price_blended_per_mtok": 16.0,
+      "effort": "medium",
+      "effort_source": "default"
+     }
+    },
+    {
      "engine": "claude",
      "engine_name": "Claude Code",
      "model": "claude-sonnet-5.5",
      "model_display": "Claude Sonnet 5.5",
-     "priority": 0.8065,
+     "priority": 0.7885,
      "status": [
       "proven"
      ],
-     "rank_rule": "tie",
-     "tie_broken": true,
+     "rank_rule": null,
+     "tie_broken": false,
      "inputs": {
-      "public_norm": 0.926,
+      "public_norm": 0.886,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 61.82,
-        "norm": 0.926,
-        "norm_before_discount": 0.926,
+        "norm": 0.886,
+        "norm_before_discount": 0.886,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Sonnet 5.5 (max)",
@@ -2339,72 +2347,26 @@
      }
     },
     {
-     "engine": "codex",
-     "engine_name": "Codex CLI",
-     "model": "gpt-6.3-astra",
-     "model_display": "GPT-6.3 Astra",
-     "priority": 0.7932,
-     "status": [
-      "probation"
-     ],
-     "successor_of": "gpt-6.2-astra",
-     "rank_rule": null,
-     "tie_broken": false,
-     "inputs": {
-      "public_norm": 0.932,
-      "public_default": false,
-      "public_metrics": {
-       "terminal_bench_4_accuracy": {
-        "source": "terminal-bench",
-        "level": "max",
-        "score": 62.12,
-        "norm": 0.932,
-        "norm_before_discount": 0.932,
-        "harness_relation": "own",
-        "harness_factor": 1.0,
-        "leaderboard_name": "GPT-6.2 Astra (max)",
-        "inherited_from": "gpt-6.2-astra",
-        "harness": "Codex",
-        "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-astra-max-codex.json"
-       }
-      },
-      "own_success": 0.667,
-      "own_jobs": 12,
-      "own_success_rate": 0.667,
-      "own_success_default": false,
-      "own_median_minutes": 3.0,
-      "speed_rank": 1.0,
-      "speed_source": "own median minutes",
-      "cost_rank": 0.38,
-      "cost_source": "own jobs",
-      "cost_default": false,
-      "cost_tier": "$$$$",
-      "price_blended_per_mtok": 16.0,
-      "effort": "medium",
-      "effort_source": "default"
-     }
-    },
-    {
      "engine": "claude",
      "engine_name": "Claude Code",
      "model": "claude-fable-5.2",
      "model_display": "Claude Fable 5.2",
-     "priority": 0.6743,
+     "priority": 0.6549,
      "status": [
       "proven"
      ],
      "rank_rule": "tie",
      "tie_broken": true,
      "inputs": {
-      "public_norm": 1.0,
+      "public_norm": 0.957,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 65.76,
-        "norm": 1.0,
-        "norm_before_discount": 1.0,
+        "norm": 0.957,
+        "norm_before_discount": 0.957,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Fable 5.2 (max)",
@@ -2433,22 +2395,22 @@
      "engine_name": "Antigravity CLI",
      "model": "gemini-4-neon",
      "model_display": "Gemini 4 Neon",
-     "priority": 0.6986,
+     "priority": 0.6842,
      "status": [
       "proven"
      ],
      "rank_rule": null,
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.732,
+      "public_norm": 0.7,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "xhigh",
         "score": 61.21,
-        "norm": 0.732,
-        "norm_before_discount": 0.915,
+        "norm": 0.7,
+        "norm_before_discount": 0.875,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Gemini 4 Neon (xhigh)",
@@ -2477,22 +2439,22 @@
      "engine_name": "Claude Code",
      "model": "claude-opus-5.5",
      "model_display": "Claude Opus 5.5",
-     "priority": 0.531,
+     "priority": 0.5116,
      "status": [
       "proven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.983,
+      "public_norm": 0.94,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 64.85,
-        "norm": 0.983,
-        "norm_before_discount": 0.983,
+        "norm": 0.94,
+        "norm_before_discount": 0.94,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Opus 5.5 (max)",
@@ -2521,22 +2483,22 @@
      "engine_name": "Antigravity CLI",
      "model": "claude-opus-5.5",
      "model_display": "Claude Opus 5.5",
-     "priority": 0.5791,
+     "priority": 0.5638,
      "status": [
       "unproven"
      ],
      "rank_rule": "tie",
      "tie_broken": true,
      "inputs": {
-      "public_norm": 0.786,
+      "public_norm": 0.752,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 64.85,
-        "norm": 0.786,
-        "norm_before_discount": 0.983,
+        "norm": 0.752,
+        "norm_before_discount": 0.94,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Opus 5.5 (max)",
@@ -2565,22 +2527,22 @@
      "engine_name": "Antigravity CLI",
      "model": "claude-sonnet-5.5",
      "model_display": "Claude Sonnet 5.5",
-     "priority": 0.5901,
+     "priority": 0.5757,
      "status": [
       "unproven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.741,
+      "public_norm": 0.709,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 61.82,
-        "norm": 0.741,
-        "norm_before_discount": 0.926,
+        "norm": 0.709,
+        "norm_before_discount": 0.886,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Sonnet 5.5 (max)",
@@ -2609,22 +2571,22 @@
      "engine_name": "Antigravity CLI",
      "model": "gemini-4-carbon",
      "model_display": "Gemini 4 Carbon",
-     "priority": 0.5879,
+     "priority": 0.5726,
      "status": [
       "unproven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.782,
+      "public_norm": 0.748,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "high",
         "score": 64.55,
-        "norm": 0.782,
-        "norm_before_discount": 0.977,
+        "norm": 0.748,
+        "norm_before_discount": 0.935,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Gemini 4 Carbon (high)",
@@ -2653,22 +2615,22 @@
      "engine_name": "Antigravity CLI",
      "model": "gemini-4-hydrogen",
      "model_display": "Gemini 4 Hydrogen",
-     "priority": 0.562,
+     "priority": 0.5489,
      "status": [
       "unproven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.659,
+      "public_norm": 0.63,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "high",
         "score": 56.36,
-        "norm": 0.659,
-        "norm_before_discount": 0.824,
+        "norm": 0.63,
+        "norm_before_discount": 0.788,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Gemini 4 Hydrogen (high)",
@@ -2693,26 +2655,57 @@
      }
     },
     {
+     "engine": "grok",
+     "engine_name": "Grok CLI",
+     "model": "grok-4.7",
+     "model_display": "Grok 4.7",
+     "priority": 0.446,
+     "status": [
+      "proven"
+     ],
+     "rank_rule": "evidence",
+     "tie_broken": false,
+     "inputs": {
+      "public_norm": 0.5,
+      "public_default": true,
+      "public_metrics": {},
+      "own_success": 0.692,
+      "own_jobs": 39,
+      "own_success_rate": 0.692,
+      "own_success_default": false,
+      "own_median_minutes": 14.8,
+      "speed_rank": 0.143,
+      "speed_source": "own median minutes",
+      "cost_rank": 0.177,
+      "cost_source": "own jobs",
+      "cost_default": false,
+      "cost_tier": "$$$",
+      "price_blended_per_mtok": 3.0,
+      "effort": "medium",
+      "effort_source": "config"
+     }
+    },
+    {
      "engine": "claude",
      "engine_name": "Claude Code",
      "model": "claude-haiku-5.5",
      "model_display": "Claude Haiku 5.5",
-     "priority": 0.5827,
+     "priority": 0.5727,
      "status": [
       "unproven"
      ],
      "rank_rule": null,
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.517,
+      "public_norm": 0.495,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 40.0,
-        "norm": 0.517,
-        "norm_before_discount": 0.517,
+        "norm": 0.495,
+        "norm_before_discount": 0.495,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Haiku 5.5 (max)",
@@ -2739,55 +2732,24 @@
     {
      "engine": "grok",
      "engine_name": "Grok CLI",
-     "model": "grok-4.7",
-     "model_display": "Grok 4.7",
-     "priority": 0.446,
-     "status": [
-      "proven"
-     ],
-     "rank_rule": null,
-     "tie_broken": false,
-     "inputs": {
-      "public_norm": 0.5,
-      "public_default": true,
-      "public_metrics": {},
-      "own_success": 0.692,
-      "own_jobs": 39,
-      "own_success_rate": 0.692,
-      "own_success_default": false,
-      "own_median_minutes": 14.8,
-      "speed_rank": 0.143,
-      "speed_source": "own median minutes",
-      "cost_rank": 0.177,
-      "cost_source": "own jobs",
-      "cost_default": false,
-      "cost_tier": "$$$",
-      "price_blended_per_mtok": 3.0,
-      "effort": "medium",
-      "effort_source": "config"
-     }
-    },
-    {
-     "engine": "grok",
-     "engine_name": "Grok CLI",
      "model": "grok-4.6",
      "model_display": "Grok 4.6",
-     "priority": 0.3038,
+     "priority": 0.3007,
      "status": [
       "unproven"
      ],
      "rank_rule": null,
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.148,
+      "public_norm": 0.141,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "none",
         "score": 20.3,
-        "norm": 0.148,
-        "norm_before_discount": 0.148,
+        "norm": 0.141,
+        "norm_before_discount": 0.141,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Grok 4.6 (none)",
@@ -3684,16 +3646,17 @@
       "arena_webdev_overall"
      ],
      "first_choice": {
-      "engine": "claude",
-      "engine_name": "Claude Code",
-      "model": "claude-opus-5.5",
-      "model_display": "Claude Opus 5.5",
-      "priority": 0.6737,
+      "engine": "codex",
+      "engine_name": "Codex CLI",
+      "model": "gpt-6.3-astra",
+      "model_display": "GPT-6.3 Astra",
+      "priority": 0.6755,
       "status": [
        "unproven"
       ],
-      "rank_rule": "tie",
-      "tie_broken": true,
+      "successor_of": "gpt-6.2-astra",
+      "rank_rule": null,
+      "tie_broken": false,
       "inputs": {
        "public_norm": 1.0,
        "public_default": false,
@@ -3701,28 +3664,28 @@
         "arena_webdev_overall": {
          "source": "arena-webdev",
          "level": "max",
-         "score": 1817.940342849074,
+         "score": 1951.279963333168,
          "norm": 1.0,
          "norm_before_discount": 1.0,
          "harness_relation": "model-only",
          "harness_factor": 1.0,
-         "leaderboard_name": "Claude Opus 5.5 (Max)",
+         "leaderboard_name": "GPT-6.3 Astra (Max)",
          "harness": "",
          "source_url": "https://arena.ai/leaderboard/webdev"
         }
        },
        "own_success": 0.5,
-       "own_jobs": 4,
+       "own_jobs": 1,
        "own_success_rate": 0.0,
        "own_success_default": true,
        "own_median_minutes": null,
        "speed_rank": 0.5,
        "speed_source": "default",
-       "cost_rank": 0.158,
+       "cost_rank": 0.17,
        "cost_source": "list price",
        "cost_default": false,
        "cost_tier": "$$$$",
-       "price_blended_per_mtok": 8.0,
+       "price_blended_per_mtok": 16.0,
        "effort": "medium",
        "effort_source": "default"
       }
@@ -3731,24 +3694,68 @@
       {
        "engine": "claude",
        "engine_name": "Claude Code",
-       "model": "claude-fable-5.2",
-       "model_display": "Claude Fable 5.2",
-       "priority": 0.65,
+       "model": "claude-opus-5.5",
+       "model_display": "Claude Opus 5.5",
+       "priority": 0.523,
        "status": [
         "unproven"
        ],
        "rank_rule": "tie",
        "tie_broken": true,
        "inputs": {
-        "public_norm": 1.0,
+        "public_norm": 0.665,
+        "public_default": false,
+        "public_metrics": {
+         "arena_webdev_overall": {
+          "source": "arena-webdev",
+          "level": "max",
+          "score": 1817.6679250130092,
+          "norm": 0.665,
+          "norm_before_discount": 0.665,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "Claude Opus 5.5 (Max)",
+          "harness": "",
+          "source_url": "https://arena.ai/leaderboard/webdev"
+         }
+        },
+        "own_success": 0.5,
+        "own_jobs": 4,
+        "own_success_rate": 0.0,
+        "own_success_default": true,
+        "own_median_minutes": null,
+        "speed_rank": 0.5,
+        "speed_source": "default",
+        "cost_rank": 0.158,
+        "cost_source": "list price",
+        "cost_default": false,
+        "cost_tier": "$$$$",
+        "price_blended_per_mtok": 8.0,
+        "effort": "medium",
+        "effort_source": "default"
+       }
+      },
+      {
+       "engine": "claude",
+       "engine_name": "Claude Code",
+       "model": "claude-fable-5.2",
+       "model_display": "Claude Fable 5.2",
+       "priority": 0.4979,
+       "status": [
+        "unproven"
+       ],
+       "rank_rule": "evidence",
+       "tie_broken": false,
+       "inputs": {
+        "public_norm": 0.662,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "xhigh",
-          "score": 1817.9389682248407,
-          "norm": 1.0,
-          "norm_before_discount": 1.0,
+          "score": 1816.7024224471493,
+          "norm": 0.662,
+          "norm_before_discount": 0.662,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Fable 5.2 (xHigh)",
@@ -3777,22 +3784,22 @@
        "engine_name": "Antigravity CLI",
        "model": "claude-opus-5.5",
        "model_display": "Claude Opus 5.5",
-       "priority": 0.6698,
+       "priority": 0.5191,
        "status": [
         "unproven"
        ],
-       "rank_rule": null,
+       "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 1.0,
+        "public_norm": 0.665,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "max",
-          "score": 1817.940342849074,
-          "norm": 1.0,
-          "norm_before_discount": 1.0,
+          "score": 1817.6679250130092,
+          "norm": 0.665,
+          "norm_before_discount": 0.665,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -3819,45 +3826,43 @@
       {
        "engine": "codex",
        "engine_name": "Codex CLI",
-       "model": "gpt-6.3-astra",
-       "model_display": "GPT-6.3 Astra",
-       "priority": 0.5963,
+       "model": "gpt-6.2-sol",
+       "model_display": "GPT-6.2 Sol",
+       "priority": 0.5003,
        "status": [
         "unproven"
        ],
-       "successor_of": "gpt-6.2-astra",
-       "rank_rule": "evidence",
-       "tie_broken": false,
+       "rank_rule": "tie",
+       "tie_broken": true,
        "inputs": {
-        "public_norm": 0.824,
+        "public_norm": 0.505,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "max",
-          "score": 1771.2834951583495,
-          "norm": 0.824,
-          "norm_before_discount": 0.824,
+          "score": 1753.9094156521865,
+          "norm": 0.505,
+          "norm_before_discount": 0.505,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Astra (Max)",
-          "inherited_from": "gpt-6.2-astra",
+          "leaderboard_name": "GPT-6.2 Sol (Max)",
           "harness": "",
           "source_url": "https://arena.ai/leaderboard/webdev"
          }
         },
         "own_success": 0.5,
         "own_jobs": 1,
-        "own_success_rate": 0.0,
+        "own_success_rate": 1.0,
         "own_success_default": true,
-        "own_median_minutes": null,
+        "own_median_minutes": 13.7,
         "speed_rank": 0.5,
-        "speed_source": "default",
-        "cost_rank": 0.17,
+        "speed_source": "own median minutes",
+        "cost_rank": 0.487,
         "cost_source": "list price",
         "cost_default": false,
-        "cost_tier": "$$$$",
-        "price_blended_per_mtok": 16.0,
+        "cost_tier": "$$$",
+        "price_blended_per_mtok": 4.0,
         "effort": "medium",
         "effort_source": "default"
        }
@@ -3867,22 +3872,22 @@
        "engine_name": "Claude Code",
        "model": "claude-sonnet-5.5",
        "model_display": "Claude Sonnet 5.5",
-       "priority": 0.62,
+       "priority": 0.4936,
        "status": [
         "unproven"
        ],
-       "rank_rule": "evidence",
-       "tie_broken": false,
+       "rank_rule": "tie",
+       "tie_broken": true,
        "inputs": {
-        "public_norm": 0.828,
+        "public_norm": 0.547,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "xhigh",
-          "score": 1772.234431227641,
-          "norm": 0.828,
-          "norm_before_discount": 0.828,
+          "score": 1770.9894930053324,
+          "norm": 0.547,
+          "norm_before_discount": 0.547,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (xHigh)",
@@ -3911,22 +3916,22 @@
        "engine_name": "Antigravity CLI",
        "model": "claude-sonnet-5.5",
        "model_display": "Claude Sonnet 5.5",
-       "priority": 0.6162,
+       "priority": 0.4898,
        "status": [
         "unproven"
        ],
-       "rank_rule": "evidence",
-       "tie_broken": false,
+       "rank_rule": "tie",
+       "tie_broken": true,
        "inputs": {
-        "public_norm": 0.828,
+        "public_norm": 0.547,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "xhigh",
-          "score": 1772.234431227641,
-          "norm": 0.828,
-          "norm_before_discount": 0.828,
+          "score": 1770.9894930053324,
+          "norm": 0.547,
+          "norm_before_discount": 0.547,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (xHigh)",
@@ -3951,70 +3956,26 @@
        }
       },
       {
-       "engine": "codex",
-       "engine_name": "Codex CLI",
-       "model": "gpt-6.2-sol",
-       "model_display": "GPT-6.2 Sol",
-       "priority": 0.6117,
-       "status": [
-        "unproven"
-       ],
-       "rank_rule": null,
-       "tie_broken": false,
-       "inputs": {
-        "public_norm": 0.753,
-        "public_default": false,
-        "public_metrics": {
-         "arena_webdev_overall": {
-          "source": "arena-webdev",
-          "level": "max",
-          "score": 1752.3408974467948,
-          "norm": 0.753,
-          "norm_before_discount": 0.753,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Sol (Max)",
-          "harness": "",
-          "source_url": "https://arena.ai/leaderboard/webdev"
-         }
-        },
-        "own_success": 0.5,
-        "own_jobs": 1,
-        "own_success_rate": 1.0,
-        "own_success_default": true,
-        "own_median_minutes": 13.7,
-        "speed_rank": 0.5,
-        "speed_source": "own median minutes",
-        "cost_rank": 0.486,
-        "cost_source": "list price",
-        "cost_default": false,
-        "cost_tier": "$$$",
-        "price_blended_per_mtok": 4.0,
-        "effort": "medium",
-        "effort_source": "default"
-       }
-      },
-      {
        "engine": "agy",
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-neon",
        "model_display": "Gemini 4 Neon",
-       "priority": 0.5793,
+       "priority": 0.4601,
        "status": [
         "unproven"
        ],
        "rank_rule": "tie",
        "tie_broken": true,
        "inputs": {
-        "public_norm": 0.777,
+        "public_norm": 0.512,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "xhigh",
-          "score": 1758.5702777638512,
-          "norm": 0.777,
-          "norm_before_discount": 0.777,
+          "score": 1757.013577256472,
+          "norm": 0.512,
+          "norm_before_discount": 0.512,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Neon (xHigh)",
@@ -4043,22 +4004,22 @@
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-carbon",
        "model_display": "Gemini 4 Carbon",
-       "priority": 0.5704,
+       "priority": 0.4529,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.779,
+        "public_norm": 0.518,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "high",
-          "score": 1759.2438250884288,
-          "norm": 0.779,
-          "norm_before_discount": 0.779,
+          "score": 1759.154927529791,
+          "norm": 0.518,
+          "norm_before_discount": 0.518,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -4087,22 +4048,22 @@
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-hydrogen",
        "model_display": "Gemini 4 Hydrogen",
-       "priority": 0.505,
+       "priority": 0.4213,
        "status": [
         "unproven"
        ],
-       "rank_rule": null,
+       "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.559,
+        "public_norm": 0.373,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "xhigh",
-          "score": 1700.6881890951054,
-          "norm": 0.559,
-          "norm_before_discount": 0.559,
+          "score": 1701.4998724936272,
+          "norm": 0.373,
+          "norm_before_discount": 0.373,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -4131,22 +4092,22 @@
        "engine_name": "Grok CLI",
        "model": "grok-4.7",
        "model_display": "Grok 4.7",
-       "priority": 0.3712,
+       "priority": 0.3198,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.333,
+        "public_norm": 0.219,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "xhigh",
-          "score": 1640.6648844412812,
-          "norm": 0.333,
-          "norm_before_discount": 0.333,
+          "score": 1640.1436979910588,
+          "norm": 0.219,
+          "norm_before_discount": 0.219,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.7 (xHigh)",
@@ -4175,22 +4136,22 @@
        "engine_name": "Grok CLI",
        "model": "grok-4.6",
        "model_display": "Grok 4.6",
-       "priority": 0.3338,
+       "priority": 0.2955,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.25,
+        "public_norm": 0.165,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "high",
-          "score": 1618.6571785048804,
-          "norm": 0.25,
-          "norm_before_discount": 0.25,
+          "score": 1618.6008361569802,
+          "norm": 0.165,
+          "norm_before_discount": 0.165,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.6 (High)",
@@ -4219,22 +4180,22 @@
        "engine_name": "Claude Code",
        "model": "claude-haiku-5.5",
        "model_display": "Claude Haiku 5.5",
-       "priority": 0.4197,
+       "priority": 0.3977,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.155,
+        "public_norm": 0.106,
         "public_default": false,
         "public_metrics": {
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": "high",
-          "score": 1593.4084520772744,
-          "norm": 0.155,
-          "norm_before_discount": 0.155,
+          "score": 1595.067009893225,
+          "norm": 0.106,
+          "norm_before_discount": 0.106,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -4276,7 +4237,7 @@
          "arena_webdev_overall": {
           "source": "arena-webdev",
           "level": null,
-          "score": 1552.27173205916,
+          "score": 1552.9272401983405,
           "norm": 0.0,
           "norm_before_discount": 0.0,
           "harness_relation": "model-only",
@@ -4505,21 +4466,21 @@
       "name": "Arena WebDev",
       "url": "https://arena.ai/leaderboard/webdev",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Sonnet 5.5",
       "ranked": true,
       "from": "high",
       "to": "xhigh",
-      "from_raw": 1713,
-      "to_raw": 1772,
-      "gain": 59
+      "from_raw": 1711,
+      "to_raw": 1771,
+      "gain": 60
      },
      {
       "source": "terminal-bench",
       "name": "Terminal-Bench 4.0",
       "url": "https://www.tbench.ai/",
       "unit": "%",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GLM-5.3-Flash",
       "ranked": false,
       "from": "none",
@@ -4533,7 +4494,7 @@
       "name": "Arena Text: coding",
       "url": "https://arena.ai/leaderboard/text",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Gemini 3.5 Flash",
       "ranked": false,
       "from": "medium",
@@ -4547,7 +4508,7 @@
       "name": "Arena Text: coding",
       "url": "https://arena.ai/leaderboard/text",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Opus 5",
       "ranked": false,
       "from": "high",
@@ -4561,35 +4522,35 @@
       "name": "Arena WebDev",
       "url": "https://arena.ai/leaderboard/webdev",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Opus 5",
       "ranked": false,
       "from": "high",
       "to": "max",
-      "from_raw": 1656,
+      "from_raw": 1657,
       "to_raw": 1692,
-      "gain": 36
+      "gain": 35
      },
      {
       "source": "arena-webdev",
       "name": "Arena WebDev",
       "url": "https://arena.ai/leaderboard/webdev",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Muse Spark 1.3",
       "ranked": false,
       "from": "xhigh",
       "to": "max",
-      "from_raw": 1619,
-      "to_raw": 1651,
-      "gain": 32
+      "from_raw": 1618,
+      "to_raw": 1652,
+      "gain": 34
      },
      {
       "source": "arena-webdev",
       "name": "Arena WebDev",
       "url": "https://arena.ai/leaderboard/webdev",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GPT-5.5 (Codex Harness)",
       "ranked": false,
       "from": "high",
@@ -4736,11 +4697,11 @@
       "model": "gpt-6.1-sol",
       "model_display": "GPT-6.1 Sol",
       "level": "high",
-      "jobs": 22,
-      "finished": 22,
+      "jobs": 20,
+      "finished": 20,
       "finished_rate": 1.0,
       "median_turns": 1,
-      "median_output_tokens": 12440
+      "median_output_tokens": 12822
      },
      {
       "engine": "claude",
@@ -4781,7 +4742,7 @@
      "cost_ratio": 1.4
     },
     "summary_lead": "GPT-6.2 Sol, medium to high:",
-    "summary": "GPT-6.2 Sol, medium to high: +3.0 on the Artificial Analysis index (52.0 to 55.0) for 1.4 times the list-price cost per task ($0.41 to $0.56); it is the first choice here, and the index is general, not this kind of task. Boards: medium to high gives +5 Arena score on Arena Text: coding (Gemini 3.5 Flash, not ranked here); above high, +59 Arena score on Arena WebDev (Claude Sonnet 5.5, high to xhigh); +1 Arena score on Arena Text: coding (Claude Opus 5, not ranked here, high to max); and 3 more; cost per level comes only from Artificial Analysis (list price per task), and no source gives tokens. Our jobs (Claude Opus 5.5 in Claude Code): 9 of 148 finished cleanly at medium, 2 of 36 at high; on the jobs each level was given (not the same jobs), median output tokens were 46,111 at medium and 107,822 at high."
+    "summary": "GPT-6.2 Sol, medium to high: +3.0 on the Artificial Analysis index (52.0 to 55.0) for 1.4 times the list-price cost per task ($0.41 to $0.56); it is the first choice here, and the index is general, not this kind of task. Boards: medium to high gives +5 Arena score on Arena Text: coding (Gemini 3.5 Flash, not ranked here); above high, +60 Arena score on Arena WebDev (Claude Sonnet 5.5, high to xhigh); +1 Arena score on Arena Text: coding (Claude Opus 5, not ranked here, high to max); and 3 more; cost per level comes only from Artificial Analysis (list price per task), and no source gives tokens. Our jobs (Claude Opus 5.5 in Claude Code): 9 of 148 finished cleanly at medium, 2 of 36 at high; on the jobs each level was given (not the same jobs), median output tokens were 46,111 at medium and 107,822 at high."
    }
   },
   "agentic": {
@@ -4803,22 +4764,22 @@
     "engine_name": "Codex CLI",
     "model": "gpt-6.2-sol",
     "model_display": "GPT-6.2 Sol",
-    "priority": 0.7113,
+    "priority": 0.6722,
     "status": [
      "proven"
     ],
     "rank_rule": null,
     "tie_broken": false,
     "inputs": {
-     "public_norm": 0.745,
+     "public_norm": 0.658,
      "public_default": false,
      "public_metrics": {
       "terminal_bench_4_accuracy": {
        "source": "terminal-bench",
        "level": "max",
        "score": 61.52,
-       "norm": 0.921,
-       "norm_before_discount": 0.921,
+       "norm": 0.881,
+       "norm_before_discount": 0.881,
        "harness_relation": "own",
        "harness_factor": 1.0,
        "leaderboard_name": "GPT-6.2 Sol (max)",
@@ -4828,9 +4789,9 @@
       "arena_agent_overall": {
        "source": "arena-agent-overall",
        "level": "max",
-       "score": 0.1135008199693361,
-       "norm": 0.34,
-       "norm_before_discount": 0.34,
+       "score": 0.06696668912489485,
+       "norm": 0.213,
+       "norm_before_discount": 0.213,
        "harness_relation": "model-only",
        "harness_factor": 1.0,
        "leaderboard_name": "GPT-6.2 Sol (Max)",
@@ -4840,9 +4801,9 @@
       "arena_agent_steerability_overall": {
        "source": "arena-agent-steerability",
        "level": "max",
-       "score": 0.11648060618680617,
-       "norm": 0.583,
-       "norm_before_discount": 0.583,
+       "score": 0.06446121512875919,
+       "norm": 0.396,
+       "norm_before_discount": 0.396,
        "harness_relation": "model-only",
        "harness_factor": 1.0,
        "leaderboard_name": "GPT-6.2 Sol (Max)",
@@ -4852,9 +4813,9 @@
       "arena_agent_task_outcome_explicit_overall": {
        "source": "arena-agent-task-completion",
        "level": "max",
-       "score": 0.09708497355264634,
-       "norm": 0.435,
-       "norm_before_discount": 0.435,
+       "score": 0.05075061608314735,
+       "norm": 0.253,
+       "norm_before_discount": 0.253,
        "harness_relation": "model-only",
        "harness_factor": 1.0,
        "leaderboard_name": "GPT-6.2 Sol (Max)",
@@ -4884,22 +4845,22 @@
      "engine_name": "Claude Code",
      "model": "claude-sonnet-5.5",
      "model_display": "Claude Sonnet 5.5",
-     "priority": 0.6506,
+     "priority": 0.6398,
      "status": [
       "proven"
      ],
      "rank_rule": "tie",
      "tie_broken": true,
      "inputs": {
-      "public_norm": 0.806,
+      "public_norm": 0.782,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 61.82,
-        "norm": 0.926,
-        "norm_before_discount": 0.926,
+        "norm": 0.886,
+        "norm_before_discount": 0.886,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Sonnet 5.5 (max)",
@@ -4909,9 +4870,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "max",
-        "score": 0.18048414645461927,
-        "norm": 0.54,
-        "norm_before_discount": 0.54,
+        "score": 0.1747700118966848,
+        "norm": 0.537,
+        "norm_before_discount": 0.537,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -4921,9 +4882,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "max",
-        "score": 0.13762661552056143,
-        "norm": 0.659,
-        "norm_before_discount": 0.659,
+        "score": 0.136080088182431,
+        "norm": 0.669,
+        "norm_before_discount": 0.669,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -4933,9 +4894,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "max",
-        "score": 0.13773783083206237,
-        "norm": 0.619,
-        "norm_before_discount": 0.619,
+        "score": 0.13069850136654104,
+        "norm": 0.624,
+        "norm_before_discount": 0.624,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -4964,22 +4925,22 @@
      "engine_name": "Claude Code",
      "model": "claude-fable-5.2",
      "model_display": "Claude Fable 5.2",
-     "priority": 0.625,
+     "priority": 0.6128,
      "status": [
       "proven"
      ],
-     "rank_rule": null,
-     "tie_broken": false,
+     "rank_rule": "tie",
+     "tie_broken": true,
      "inputs": {
-      "public_norm": 1.0,
+      "public_norm": 0.973,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 65.76,
-        "norm": 1.0,
-        "norm_before_discount": 1.0,
+        "norm": 0.957,
+        "norm_before_discount": 0.957,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Fable 5.2 (max)",
@@ -4989,7 +4950,7 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "max",
-        "score": 0.3341368820759325,
+        "score": 0.32926081971629273,
         "norm": 1.0,
         "norm_before_discount": 1.0,
         "harness_relation": "model-only",
@@ -5001,7 +4962,7 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "max",
-        "score": 0.23212392353108183,
+        "score": 0.2230180209383753,
         "norm": 1.0,
         "norm_before_discount": 1.0,
         "harness_relation": "model-only",
@@ -5013,7 +4974,7 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "max",
-        "score": 0.22183735440063568,
+        "score": 0.21181696575921827,
         "norm": 1.0,
         "norm_before_discount": 1.0,
         "harness_relation": "model-only",
@@ -5040,26 +5001,107 @@
      }
     },
     {
+     "engine": "codex",
+     "engine_name": "Codex CLI",
+     "model": "gpt-6.3-astra",
+     "model_display": "GPT-6.3 Astra",
+     "priority": 0.588,
+     "status": [
+      "unproven"
+     ],
+     "successor_of": "gpt-6.2-astra",
+     "rank_rule": "evidence",
+     "tie_broken": false,
+     "inputs": {
+      "public_norm": 0.945,
+      "public_default": false,
+      "public_metrics": {
+       "terminal_bench_4_accuracy": {
+        "source": "terminal-bench",
+        "level": "max",
+        "score": 68.18,
+        "norm": 1.0,
+        "norm_before_discount": 1.0,
+        "harness_relation": "own",
+        "harness_factor": 1.0,
+        "leaderboard_name": "GPT-6.3 Astra (max)",
+        "harness": "Codex",
+        "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json"
+       },
+       "arena_agent_overall": {
+        "source": "arena-agent-overall",
+        "level": "max",
+        "score": 0.28393903573407536,
+        "norm": 0.864,
+        "norm_before_discount": 0.864,
+        "harness_relation": "model-only",
+        "harness_factor": 1.0,
+        "leaderboard_name": "GPT-6.3 Astra (Max)",
+        "harness": "",
+        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
+       },
+       "arena_agent_steerability_overall": {
+        "source": "arena-agent-steerability",
+        "level": "max",
+        "score": 0.1754284148153396,
+        "norm": 0.819,
+        "norm_before_discount": 0.819,
+        "harness_relation": "model-only",
+        "harness_factor": 1.0,
+        "leaderboard_name": "GPT-6.3 Astra (Max)",
+        "harness": "",
+        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
+       },
+       "arena_agent_task_outcome_explicit_overall": {
+        "source": "arena-agent-task-completion",
+        "level": "max",
+        "score": 0.18605397130681156,
+        "norm": 0.88,
+        "norm_before_discount": 0.88,
+        "harness_relation": "model-only",
+        "harness_factor": 1.0,
+        "leaderboard_name": "GPT-6.3 Astra (Max)",
+        "harness": "",
+        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
+       }
+      },
+      "own_success": 0.5,
+      "own_jobs": 3,
+      "own_success_rate": 0.667,
+      "own_success_default": true,
+      "own_median_minutes": 5.8,
+      "speed_rank": 0.167,
+      "speed_source": "own median minutes",
+      "cost_rank": 0.085,
+      "cost_source": "list price",
+      "cost_default": false,
+      "cost_tier": "$$$$",
+      "price_blended_per_mtok": 16.0,
+      "effort": "medium",
+      "effort_source": "default"
+     }
+    },
+    {
      "engine": "claude",
      "engine_name": "Claude Code",
      "model": "claude-opus-5.5",
      "model_display": "Claude Opus 5.5",
-     "priority": 0.5342,
+     "priority": 0.5287,
      "status": [
       "proven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.916,
+      "public_norm": 0.904,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 64.85,
-        "norm": 0.983,
-        "norm_before_discount": 0.983,
+        "norm": 0.94,
+        "norm_before_discount": 0.94,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Opus 5.5 (max)",
@@ -5069,9 +5111,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "max",
-        "score": 0.24706354337665887,
-        "norm": 0.74,
-        "norm_before_discount": 0.74,
+        "score": 0.2596633778399915,
+        "norm": 0.791,
+        "norm_before_discount": 0.791,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -5081,9 +5123,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "max",
-        "score": 0.18384603280610556,
-        "norm": 0.826,
-        "norm_before_discount": 0.826,
+        "score": 0.18521448692856274,
+        "norm": 0.856,
+        "norm_before_discount": 0.856,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -5093,9 +5135,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "max",
-        "score": 0.18741692472335092,
-        "norm": 0.844,
-        "norm_before_discount": 0.844,
+        "score": 0.18795542664877518,
+        "norm": 0.889,
+        "norm_before_discount": 0.889,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -5124,22 +5166,22 @@
      "engine_name": "Antigravity CLI",
      "model": "claude-opus-5.5",
      "model_display": "Claude Opus 5.5",
-     "priority": 0.5651,
+     "priority": 0.5629,
      "status": [
       "unproven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.792,
+      "public_norm": 0.787,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 64.85,
-        "norm": 0.786,
-        "norm_before_discount": 0.983,
+        "norm": 0.752,
+        "norm_before_discount": 0.94,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Opus 5.5 (max)",
@@ -5149,9 +5191,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "max",
-        "score": 0.24706354337665887,
-        "norm": 0.74,
-        "norm_before_discount": 0.74,
+        "score": 0.2596633778399915,
+        "norm": 0.791,
+        "norm_before_discount": 0.791,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -5161,9 +5203,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "max",
-        "score": 0.18384603280610556,
-        "norm": 0.826,
-        "norm_before_discount": 0.826,
+        "score": 0.18521448692856274,
+        "norm": 0.856,
+        "norm_before_discount": 0.856,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -5173,9 +5215,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "max",
-        "score": 0.18741692472335092,
-        "norm": 0.844,
-        "norm_before_discount": 0.844,
+        "score": 0.18795542664877518,
+        "norm": 0.889,
+        "norm_before_discount": 0.889,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -5204,22 +5246,22 @@
      "engine_name": "Antigravity CLI",
      "model": "gemini-4-carbon",
      "model_display": "Gemini 4 Carbon",
-     "priority": 0.5489,
+     "priority": 0.5444,
      "status": [
       "unproven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.756,
+      "public_norm": 0.746,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "high",
         "score": 64.55,
-        "norm": 0.782,
-        "norm_before_discount": 0.977,
+        "norm": 0.748,
+        "norm_before_discount": 0.935,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Gemini 4 Carbon (high)",
@@ -5229,9 +5271,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "high",
-        "score": 0.2042052363119871,
-        "norm": 0.611,
-        "norm_before_discount": 0.611,
+        "score": 0.20705692190826322,
+        "norm": 0.633,
+        "norm_before_discount": 0.633,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -5241,9 +5283,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "high",
-        "score": 0.1674674669687401,
-        "norm": 0.767,
-        "norm_before_discount": 0.767,
+        "score": 0.159520022551757,
+        "norm": 0.758,
+        "norm_before_discount": 0.758,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -5253,9 +5295,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "high",
-        "score": 0.16963622517686427,
-        "norm": 0.763,
-        "norm_before_discount": 0.763,
+        "score": 0.17730274614511254,
+        "norm": 0.84,
+        "norm_before_discount": 0.84,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -5280,191 +5322,26 @@
      }
     },
     {
-     "engine": "codex",
-     "engine_name": "Codex CLI",
-     "model": "gpt-6.3-astra",
-     "model_display": "GPT-6.3 Astra",
-     "priority": 0.5035,
-     "status": [
-      "unproven"
-     ],
-     "successor_of": "gpt-6.2-astra",
-     "rank_rule": "evidence",
-     "tie_broken": false,
-     "inputs": {
-      "public_norm": 0.757,
-      "public_default": false,
-      "public_metrics": {
-       "terminal_bench_4_accuracy": {
-        "source": "terminal-bench",
-        "level": "max",
-        "score": 62.12,
-        "norm": 0.932,
-        "norm_before_discount": 0.932,
-        "harness_relation": "own",
-        "harness_factor": 1.0,
-        "leaderboard_name": "GPT-6.2 Astra (max)",
-        "inherited_from": "gpt-6.2-astra",
-        "harness": "Codex",
-        "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-astra-max-codex.json"
-       },
-       "arena_agent_overall": {
-        "source": "arena-agent-overall",
-        "level": "max",
-        "score": 0.13548091933604017,
-        "norm": 0.406,
-        "norm_before_discount": 0.406,
-        "harness_relation": "model-only",
-        "harness_factor": 1.0,
-        "leaderboard_name": "GPT-6.2 Astra (Max)",
-        "inherited_from": "gpt-6.2-astra",
-        "harness": "",
-        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
-       },
-       "arena_agent_steerability_overall": {
-        "source": "arena-agent-steerability",
-        "level": "max",
-        "score": 0.09901815114668261,
-        "norm": 0.52,
-        "norm_before_discount": 0.52,
-        "harness_relation": "model-only",
-        "harness_factor": 1.0,
-        "leaderboard_name": "GPT-6.2 Astra (Max)",
-        "inherited_from": "gpt-6.2-astra",
-        "harness": "",
-        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
-       },
-       "arena_agent_task_outcome_explicit_overall": {
-        "source": "arena-agent-task-completion",
-        "level": "max",
-        "score": 0.1047403277023411,
-        "norm": 0.469,
-        "norm_before_discount": 0.469,
-        "harness_relation": "model-only",
-        "harness_factor": 1.0,
-        "leaderboard_name": "GPT-6.2 Astra (Max)",
-        "inherited_from": "gpt-6.2-astra",
-        "harness": "",
-        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
-       }
-      },
-      "own_success": 0.5,
-      "own_jobs": 3,
-      "own_success_rate": 0.667,
-      "own_success_default": true,
-      "own_median_minutes": 5.8,
-      "speed_rank": 0.167,
-      "speed_source": "own median minutes",
-      "cost_rank": 0.085,
-      "cost_source": "list price",
-      "cost_default": false,
-      "cost_tier": "$$$$",
-      "price_blended_per_mtok": 16.0,
-      "effort": "medium",
-      "effort_source": "default"
-     }
-    },
-    {
-     "engine": "agy",
-     "engine_name": "Antigravity CLI",
-     "model": "claude-sonnet-5.5",
-     "model_display": "Claude Sonnet 5.5",
-     "priority": 0.5363,
-     "status": [
-      "unproven"
-     ],
-     "rank_rule": "evidence",
-     "tie_broken": false,
-     "inputs": {
-      "public_norm": 0.69,
-      "public_default": false,
-      "public_metrics": {
-       "terminal_bench_4_accuracy": {
-        "source": "terminal-bench",
-        "level": "max",
-        "score": 61.82,
-        "norm": 0.741,
-        "norm_before_discount": 0.926,
-        "harness_relation": "other",
-        "harness_factor": 0.8,
-        "leaderboard_name": "Sonnet 5.5 (max)",
-        "harness": "Claude Code",
-        "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-09-30-anthropic-claude-sonnet-5-5-max-claude-code.json"
-       },
-       "arena_agent_overall": {
-        "source": "arena-agent-overall",
-        "level": "max",
-        "score": 0.18048414645461927,
-        "norm": 0.54,
-        "norm_before_discount": 0.54,
-        "harness_relation": "model-only",
-        "harness_factor": 1.0,
-        "leaderboard_name": "Claude Sonnet 5.5 (Max)",
-        "harness": "",
-        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
-       },
-       "arena_agent_steerability_overall": {
-        "source": "arena-agent-steerability",
-        "level": "max",
-        "score": 0.13762661552056143,
-        "norm": 0.659,
-        "norm_before_discount": 0.659,
-        "harness_relation": "model-only",
-        "harness_factor": 1.0,
-        "leaderboard_name": "Claude Sonnet 5.5 (Max)",
-        "harness": "",
-        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
-       },
-       "arena_agent_task_outcome_explicit_overall": {
-        "source": "arena-agent-task-completion",
-        "level": "max",
-        "score": 0.13773783083206237,
-        "norm": 0.619,
-        "norm_before_discount": 0.619,
-        "harness_relation": "model-only",
-        "harness_factor": 1.0,
-        "leaderboard_name": "Claude Sonnet 5.5 (Max)",
-        "harness": "",
-        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
-       }
-      },
-      "own_success": 0.5,
-      "own_jobs": 0,
-      "own_success_rate": null,
-      "own_success_default": true,
-      "own_median_minutes": null,
-      "speed_rank": 0.5,
-      "speed_source": "default",
-      "cost_rank": 0.172,
-      "cost_source": "list price",
-      "cost_default": false,
-      "cost_tier": "$$$",
-      "price_blended_per_mtok": 4.0,
-      "effort": "high",
-      "effort_source": "default"
-     }
-    },
-    {
      "engine": "agy",
      "engine_name": "Antigravity CLI",
      "model": "gemini-4-neon",
      "model_display": "Gemini 4 Neon",
-     "priority": 0.4724,
+     "priority": 0.4715,
      "status": [
       "unproven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.737,
+      "public_norm": 0.735,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "xhigh",
         "score": 61.21,
-        "norm": 0.732,
-        "norm_before_discount": 0.915,
+        "norm": 0.7,
+        "norm_before_discount": 0.875,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Gemini 4 Neon (xhigh)",
@@ -5474,9 +5351,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "xhigh",
-        "score": 0.21312605906605425,
-        "norm": 0.638,
-        "norm_before_discount": 0.638,
+        "score": 0.21684981622411825,
+        "norm": 0.663,
+        "norm_before_discount": 0.663,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Neon (xHigh)",
@@ -5486,9 +5363,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "xhigh",
-        "score": 0.17150372890616156,
-        "norm": 0.781,
-        "norm_before_discount": 0.781,
+        "score": 0.16772055597795404,
+        "norm": 0.789,
+        "norm_before_discount": 0.789,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Neon (xHigh)",
@@ -5498,9 +5375,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "xhigh",
-        "score": 0.18102993921327581,
-        "norm": 0.815,
-        "norm_before_discount": 0.815,
+        "score": 0.19643228131512502,
+        "norm": 0.929,
+        "norm_before_discount": 0.929,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Neon (xHigh)",
@@ -5529,22 +5406,22 @@
      "engine_name": "Antigravity CLI",
      "model": "gemini-4-hydrogen",
      "model_display": "Gemini 4 Hydrogen",
-     "priority": 0.5177,
+     "priority": 0.5132,
      "status": [
       "unproven"
      ],
      "rank_rule": "evidence",
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.633,
+      "public_norm": 0.623,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "high",
         "score": 56.36,
-        "norm": 0.659,
-        "norm_before_discount": 0.824,
+        "norm": 0.63,
+        "norm_before_discount": 0.788,
         "harness_relation": "other",
         "harness_factor": 0.8,
         "leaderboard_name": "Gemini 4 Hydrogen (high)",
@@ -5554,9 +5431,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "xhigh",
-        "score": 0.16162852772914094,
-        "norm": 0.484,
-        "norm_before_discount": 0.484,
+        "score": 0.16450031870947765,
+        "norm": 0.506,
+        "norm_before_discount": 0.506,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -5566,9 +5443,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "xhigh",
-        "score": 0.13506465413427082,
-        "norm": 0.65,
-        "norm_before_discount": 0.65,
+        "score": 0.12467106892437851,
+        "norm": 0.625,
+        "norm_before_discount": 0.625,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -5578,9 +5455,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "xhigh",
-        "score": 0.14209058974555144,
-        "norm": 0.639,
-        "norm_before_discount": 0.639,
+        "score": 0.14818726627210999,
+        "norm": 0.705,
+        "norm_before_discount": 0.705,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -5605,26 +5482,106 @@
      }
     },
     {
+     "engine": "agy",
+     "engine_name": "Antigravity CLI",
+     "model": "claude-sonnet-5.5",
+     "model_display": "Claude Sonnet 5.5",
+     "priority": 0.5282,
+     "status": [
+      "unproven"
+     ],
+     "rank_rule": "evidence",
+     "tie_broken": false,
+     "inputs": {
+      "public_norm": 0.672,
+      "public_default": false,
+      "public_metrics": {
+       "terminal_bench_4_accuracy": {
+        "source": "terminal-bench",
+        "level": "max",
+        "score": 61.82,
+        "norm": 0.709,
+        "norm_before_discount": 0.886,
+        "harness_relation": "other",
+        "harness_factor": 0.8,
+        "leaderboard_name": "Sonnet 5.5 (max)",
+        "harness": "Claude Code",
+        "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-09-30-anthropic-claude-sonnet-5-5-max-claude-code.json"
+       },
+       "arena_agent_overall": {
+        "source": "arena-agent-overall",
+        "level": "max",
+        "score": 0.1747700118966848,
+        "norm": 0.537,
+        "norm_before_discount": 0.537,
+        "harness_relation": "model-only",
+        "harness_factor": 1.0,
+        "leaderboard_name": "Claude Sonnet 5.5 (Max)",
+        "harness": "",
+        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
+       },
+       "arena_agent_steerability_overall": {
+        "source": "arena-agent-steerability",
+        "level": "max",
+        "score": 0.136080088182431,
+        "norm": 0.669,
+        "norm_before_discount": 0.669,
+        "harness_relation": "model-only",
+        "harness_factor": 1.0,
+        "leaderboard_name": "Claude Sonnet 5.5 (Max)",
+        "harness": "",
+        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
+       },
+       "arena_agent_task_outcome_explicit_overall": {
+        "source": "arena-agent-task-completion",
+        "level": "max",
+        "score": 0.13069850136654104,
+        "norm": 0.624,
+        "norm_before_discount": 0.624,
+        "harness_relation": "model-only",
+        "harness_factor": 1.0,
+        "leaderboard_name": "Claude Sonnet 5.5 (Max)",
+        "harness": "",
+        "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
+       }
+      },
+      "own_success": 0.5,
+      "own_jobs": 0,
+      "own_success_rate": null,
+      "own_success_default": true,
+      "own_median_minutes": null,
+      "speed_rank": 0.5,
+      "speed_source": "default",
+      "cost_rank": 0.172,
+      "cost_source": "list price",
+      "cost_default": false,
+      "cost_tier": "$$$",
+      "price_blended_per_mtok": 4.0,
+      "effort": "high",
+      "effort_source": "default"
+     }
+    },
+    {
      "engine": "claude",
      "engine_name": "Claude Code",
      "model": "claude-haiku-5.5",
      "model_display": "Claude Haiku 5.5",
-     "priority": 0.5825,
+     "priority": 0.5735,
      "status": [
       "unproven"
      ],
      "rank_rule": null,
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.35,
+      "public_norm": 0.33,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "max",
         "score": 40.0,
-        "norm": 0.517,
-        "norm_before_discount": 0.517,
+        "norm": 0.495,
+        "norm_before_discount": 0.495,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Haiku 5.5 (max)",
@@ -5634,9 +5591,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "high",
-        "score": 0.0017838990191343627,
-        "norm": 0.006,
-        "norm_before_discount": 0.006,
+        "score": -0.004065905377141389,
+        "norm": 0.0,
+        "norm_before_discount": 0.0,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -5646,9 +5603,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "high",
-        "score": 0.01164535947116535,
-        "norm": 0.204,
-        "norm_before_discount": 0.204,
+        "score": 0.0031466342823474602,
+        "norm": 0.162,
+        "norm_before_discount": 0.162,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -5658,9 +5615,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "high",
-        "score": 0.002197021702466939,
-        "norm": 0.004,
-        "norm_before_discount": 0.004,
+        "score": -0.003759342347165462,
+        "norm": 0.0,
+        "norm_before_discount": 0.0,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -5689,22 +5646,22 @@
      "engine_name": "Grok CLI",
      "model": "grok-4.6",
      "model_display": "Grok 4.6",
-     "priority": 0.2561,
+     "priority": 0.2574,
      "status": [
       "unproven"
      ],
      "rank_rule": "tie",
      "tie_broken": true,
      "inputs": {
-      "public_norm": 0.103,
+      "public_norm": 0.106,
       "public_default": false,
       "public_metrics": {
        "terminal_bench_4_accuracy": {
         "source": "terminal-bench",
         "level": "none",
         "score": 20.3,
-        "norm": 0.148,
-        "norm_before_discount": 0.148,
+        "norm": 0.141,
+        "norm_before_discount": 0.141,
         "harness_relation": "own",
         "harness_factor": 1.0,
         "leaderboard_name": "Grok 4.6 (none)",
@@ -5714,9 +5671,9 @@
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "xhigh",
-        "score": -0.00021114654429669924,
-        "norm": 0.0,
-        "norm_before_discount": 0.0,
+        "score": 0.001581075266462823,
+        "norm": 0.017,
+        "norm_before_discount": 0.017,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Grok 4.6 (xHigh)",
@@ -5726,9 +5683,9 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "xhigh",
-        "score": -0.021922033458957546,
-        "norm": 0.083,
-        "norm_before_discount": 0.083,
+        "score": -0.02136323920830041,
+        "norm": 0.069,
+        "norm_before_discount": 0.069,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Grok 4.6 (xHigh)",
@@ -5738,9 +5695,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "xhigh",
-        "score": 0.001213605488890157,
-        "norm": 0.0,
-        "norm_before_discount": 0.0,
+        "score": 0.00901268540890321,
+        "norm": 0.059,
+        "norm_before_discount": 0.059,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Grok 4.6 (xHigh)",
@@ -5769,22 +5726,22 @@
      "engine_name": "Grok CLI",
      "model": "grok-4.7",
      "model_display": "Grok 4.7",
-     "priority": 0.2453,
+     "priority": 0.257,
      "status": [
       "unproven"
      ],
      "rank_rule": null,
      "tie_broken": false,
      "inputs": {
-      "public_norm": 0.079,
+      "public_norm": 0.105,
       "public_default": false,
       "public_metrics": {
        "arena_agent_overall": {
         "source": "arena-agent-overall",
         "level": "xhigh",
-        "score": 0.014932492291410842,
-        "norm": 0.045,
-        "norm_before_discount": 0.045,
+        "score": 0.020354123244499284,
+        "norm": 0.073,
+        "norm_before_discount": 0.073,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Grok 4.7 (xHigh)",
@@ -5794,7 +5751,7 @@
        "arena_agent_steerability_overall": {
         "source": "arena-agent-steerability",
         "level": "xhigh",
-        "score": -0.044906756337264875,
+        "score": -0.039367574801371596,
         "norm": 0.0,
         "norm_before_discount": 0.0,
         "harness_relation": "model-only",
@@ -5806,9 +5763,9 @@
        "arena_agent_task_outcome_explicit_overall": {
         "source": "arena-agent-task-completion",
         "level": "xhigh",
-        "score": 0.0433780993340771,
-        "norm": 0.191,
-        "norm_before_discount": 0.191,
+        "score": 0.04819755146685423,
+        "norm": 0.241,
+        "norm_before_discount": 0.241,
         "harness_relation": "model-only",
         "harness_factor": 1.0,
         "leaderboard_name": "Grok 4.7 (xHigh)",
@@ -5885,41 +5842,42 @@
       "arena_agent_bash_reliability_overall"
      ],
      "first_choice": {
-      "engine": "claude",
-      "engine_name": "Claude Code",
-      "model": "claude-opus-5.5",
-      "model_display": "Claude Opus 5.5",
-      "priority": 0.6674,
+      "engine": "codex",
+      "engine_name": "Codex CLI",
+      "model": "gpt-6.3-astra",
+      "model_display": "GPT-6.3 Astra",
+      "priority": 0.644,
       "status": [
        "unproven"
       ],
+      "successor_of": "gpt-6.2-astra",
       "rank_rule": "evidence",
       "tie_broken": false,
       "inputs": {
-       "public_norm": 0.986,
+       "public_norm": 0.93,
        "public_default": false,
        "public_metrics": {
         "terminal_bench_4_accuracy": {
          "source": "terminal-bench",
          "level": "max",
-         "score": 64.85,
-         "norm": 0.983,
-         "norm_before_discount": 0.983,
+         "score": 68.18,
+         "norm": 1.0,
+         "norm_before_discount": 1.0,
          "harness_relation": "own",
          "harness_factor": 1.0,
-         "leaderboard_name": "Opus 5.5 (max)",
-         "harness": "Claude Code",
-         "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-09-30-anthropic-claude-opus-5-5-max-claude-code.json"
+         "leaderboard_name": "GPT-6.3 Astra (max)",
+         "harness": "Codex",
+         "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json"
         },
         "arena_agent_bash_reliability_overall": {
          "source": "arena-agent-bash-reliability",
          "level": "max",
-         "score": 0.1322892311556848,
-         "norm": 1.0,
-         "norm_before_discount": 1.0,
+         "score": 0.0481882506043573,
+         "norm": 0.58,
+         "norm_before_discount": 0.58,
          "harness_relation": "model-only",
          "harness_factor": 1.0,
-         "leaderboard_name": "Claude Opus 5.5 (Max)",
+         "leaderboard_name": "GPT-6.3 Astra (Max)",
          "harness": "",
          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_bash_reliability"
         }
@@ -5931,11 +5889,11 @@
        "own_median_minutes": null,
        "speed_rank": 0.5,
        "speed_source": "default",
-       "cost_rank": 0.158,
+       "cost_rank": 0.17,
        "cost_source": "list price",
        "cost_default": false,
        "cost_tier": "$$$$",
-       "price_blended_per_mtok": 8.0,
+       "price_blended_per_mtok": 16.0,
        "effort": "medium",
        "effort_source": "default"
       }
@@ -5944,24 +5902,80 @@
       {
        "engine": "claude",
        "engine_name": "Claude Code",
-       "model": "claude-fable-5.2",
-       "model_display": "Claude Fable 5.2",
-       "priority": 0.6468,
+       "model": "claude-opus-5.5",
+       "model_display": "Claude Opus 5.5",
+       "priority": 0.6512,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.993,
+        "public_norm": 0.95,
+        "public_default": false,
+        "public_metrics": {
+         "terminal_bench_4_accuracy": {
+          "source": "terminal-bench",
+          "level": "max",
+          "score": 64.85,
+          "norm": 0.94,
+          "norm_before_discount": 0.94,
+          "harness_relation": "own",
+          "harness_factor": 1.0,
+          "leaderboard_name": "Opus 5.5 (max)",
+          "harness": "Claude Code",
+          "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-09-30-anthropic-claude-opus-5-5-max-claude-code.json"
+         },
+         "arena_agent_bash_reliability_overall": {
+          "source": "arena-agent-bash-reliability",
+          "level": "max",
+          "score": 0.13202421894835195,
+          "norm": 1.0,
+          "norm_before_discount": 1.0,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "Claude Opus 5.5 (Max)",
+          "harness": "",
+          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_bash_reliability"
+         }
+        },
+        "own_success": 0.5,
+        "own_jobs": 0,
+        "own_success_rate": null,
+        "own_success_default": true,
+        "own_median_minutes": null,
+        "speed_rank": 0.5,
+        "speed_source": "default",
+        "cost_rank": 0.158,
+        "cost_source": "list price",
+        "cost_default": false,
+        "cost_tier": "$$$$",
+        "price_blended_per_mtok": 8.0,
+        "effort": "medium",
+        "effort_source": "default"
+       }
+      },
+      {
+       "engine": "claude",
+       "engine_name": "Claude Code",
+       "model": "claude-fable-5.2",
+       "model_display": "Claude Fable 5.2",
+       "priority": 0.6306,
+       "status": [
+        "unproven"
+       ],
+       "rank_rule": "evidence",
+       "tie_broken": false,
+       "inputs": {
+        "public_norm": 0.957,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "max",
           "score": 65.76,
-          "norm": 1.0,
-          "norm_before_discount": 1.0,
+          "norm": 0.957,
+          "norm_before_discount": 0.957,
           "harness_relation": "own",
           "harness_factor": 1.0,
           "leaderboard_name": "Fable 5.2 (max)",
@@ -5971,9 +5985,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "max",
-          "score": 0.12340681016282298,
-          "norm": 0.955,
-          "norm_before_discount": 0.955,
+          "score": 0.12359257017385748,
+          "norm": 0.958,
+          "norm_before_discount": 0.958,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Fable 5.2 (Max)",
@@ -6002,22 +6016,22 @@
        "engine_name": "Claude Code",
        "model": "claude-sonnet-5.5",
        "model_display": "Claude Sonnet 5.5",
-       "priority": 0.665,
+       "priority": 0.6497,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.928,
+        "public_norm": 0.894,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "max",
           "score": 61.82,
-          "norm": 0.926,
-          "norm_before_discount": 0.926,
+          "norm": 0.886,
+          "norm_before_discount": 0.886,
           "harness_relation": "own",
           "harness_factor": 1.0,
           "leaderboard_name": "Sonnet 5.5 (max)",
@@ -6027,9 +6041,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "max",
-          "score": 0.12040550014494113,
-          "norm": 0.94,
-          "norm_before_discount": 0.94,
+          "score": 0.11907000993111187,
+          "norm": 0.935,
+          "norm_before_discount": 0.935,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -6056,83 +6070,24 @@
       {
        "engine": "codex",
        "engine_name": "Codex CLI",
-       "model": "gpt-6.3-astra",
-       "model_display": "GPT-6.3 Astra",
-       "priority": 0.6296,
-       "status": [
-        "unproven"
-       ],
-       "successor_of": "gpt-6.2-astra",
-       "rank_rule": "evidence",
-       "tie_broken": false,
-       "inputs": {
-        "public_norm": 0.898,
-        "public_default": false,
-        "public_metrics": {
-         "terminal_bench_4_accuracy": {
-          "source": "terminal-bench",
-          "level": "max",
-          "score": 62.12,
-          "norm": 0.932,
-          "norm_before_discount": 0.932,
-          "harness_relation": "own",
-          "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Astra (max)",
-          "inherited_from": "gpt-6.2-astra",
-          "harness": "Codex",
-          "source_url": "https://github.com/harbor-framework/terminal-bench/blob/main/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-astra-max-codex.json"
-         },
-         "arena_agent_bash_reliability_overall": {
-          "source": "arena-agent-bash-reliability",
-          "level": "max",
-          "score": 0.07811054349435961,
-          "norm": 0.728,
-          "norm_before_discount": 0.728,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Astra (Max)",
-          "inherited_from": "gpt-6.2-astra",
-          "harness": "",
-          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_bash_reliability"
-         }
-        },
-        "own_success": 0.5,
-        "own_jobs": 0,
-        "own_success_rate": null,
-        "own_success_default": true,
-        "own_median_minutes": null,
-        "speed_rank": 0.5,
-        "speed_source": "default",
-        "cost_rank": 0.17,
-        "cost_source": "list price",
-        "cost_default": false,
-        "cost_tier": "$$$$",
-        "price_blended_per_mtok": 16.0,
-        "effort": "medium",
-        "effort_source": "default"
-       }
-      },
-      {
-       "engine": "codex",
-       "engine_name": "Codex CLI",
        "model": "gpt-6.2-sol",
        "model_display": "GPT-6.2 Sol",
-       "priority": 0.645,
+       "priority": 0.6331,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.827,
+        "public_norm": 0.8,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "max",
           "score": 61.52,
-          "norm": 0.921,
-          "norm_before_discount": 0.921,
+          "norm": 0.881,
+          "norm_before_discount": 0.881,
           "harness_relation": "own",
           "harness_factor": 1.0,
           "leaderboard_name": "GPT-6.2 Sol (max)",
@@ -6142,9 +6097,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "max",
-          "score": 0.003839402269416675,
-          "norm": 0.354,
-          "norm_before_discount": 0.354,
+          "score": 0.010737204600501343,
+          "norm": 0.393,
+          "norm_before_discount": 0.393,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "GPT-6.2 Sol (Max)",
@@ -6159,7 +6114,7 @@
         "own_median_minutes": null,
         "speed_rank": 0.5,
         "speed_source": "default",
-        "cost_rank": 0.486,
+        "cost_rank": 0.487,
         "cost_source": "list price",
         "cost_default": false,
         "cost_tier": "$$$",
@@ -6173,22 +6128,22 @@
        "engine_name": "Antigravity CLI",
        "model": "claude-sonnet-5.5",
        "model_display": "Claude Sonnet 5.5",
-       "priority": 0.5919,
+       "priority": 0.5798,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.774,
+        "public_norm": 0.747,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "max",
           "score": 61.82,
-          "norm": 0.741,
-          "norm_before_discount": 0.926,
+          "norm": 0.709,
+          "norm_before_discount": 0.886,
           "harness_relation": "other",
           "harness_factor": 0.8,
           "leaderboard_name": "Sonnet 5.5 (max)",
@@ -6198,9 +6153,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "max",
-          "score": 0.12040550014494113,
-          "norm": 0.94,
-          "norm_before_discount": 0.94,
+          "score": 0.11907000993111187,
+          "norm": 0.935,
+          "norm_before_discount": 0.935,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -6229,22 +6184,22 @@
        "engine_name": "Antigravity CLI",
        "model": "claude-opus-5.5",
        "model_display": "Claude Opus 5.5",
-       "priority": 0.5897,
+       "priority": 0.5766,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.822,
+        "public_norm": 0.793,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "max",
           "score": 64.85,
-          "norm": 0.786,
-          "norm_before_discount": 0.983,
+          "norm": 0.752,
+          "norm_before_discount": 0.94,
           "harness_relation": "other",
           "harness_factor": 0.8,
           "leaderboard_name": "Opus 5.5 (max)",
@@ -6254,7 +6209,7 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "max",
-          "score": 0.1322892311556848,
+          "score": 0.13202421894835195,
           "norm": 1.0,
           "norm_before_discount": 1.0,
           "harness_relation": "model-only",
@@ -6285,22 +6240,22 @@
        "engine_name": "Grok CLI",
        "model": "grok-4.7",
        "model_display": "Grok 4.7",
-       "priority": 0.5466,
+       "priority": 0.5439,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.723,
+        "public_norm": 0.717,
         "public_default": false,
         "public_metrics": {
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "xhigh",
-          "score": 0.07709177722451149,
-          "norm": 0.723,
-          "norm_before_discount": 0.723,
+          "score": 0.07560527079393395,
+          "norm": 0.717,
+          "norm_before_discount": 0.717,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.7 (xHigh)",
@@ -6329,22 +6284,22 @@
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-neon",
        "model_display": "Gemini 4 Neon",
-       "priority": 0.5042,
+       "priority": 0.492,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.61,
+        "public_norm": 0.583,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "xhigh",
           "score": 61.21,
-          "norm": 0.732,
-          "norm_before_discount": 0.915,
+          "norm": 0.7,
+          "norm_before_discount": 0.875,
           "harness_relation": "other",
           "harness_factor": 0.8,
           "leaderboard_name": "Gemini 4 Neon (xhigh)",
@@ -6354,7 +6309,7 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "xhigh",
-          "score": -0.06662653287892203,
+          "score": -0.06763001681478589,
           "norm": 0.0,
           "norm_before_discount": 0.0,
           "harness_relation": "model-only",
@@ -6385,22 +6340,22 @@
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-carbon",
        "model_display": "Gemini 4 Carbon",
-       "priority": 0.5141,
+       "priority": 0.5024,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.654,
+        "public_norm": 0.628,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "high",
           "score": 64.55,
-          "norm": 0.782,
-          "norm_before_discount": 0.977,
+          "norm": 0.748,
+          "norm_before_discount": 0.935,
           "harness_relation": "other",
           "harness_factor": 0.8,
           "leaderboard_name": "Gemini 4 Carbon (high)",
@@ -6410,9 +6365,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "high",
-          "score": -0.06355346519680735,
-          "norm": 0.015,
-          "norm_before_discount": 0.015,
+          "score": -0.061661057070869524,
+          "norm": 0.03,
+          "norm_before_discount": 0.03,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -6441,22 +6396,22 @@
        "engine_name": "Claude Code",
        "model": "claude-haiku-5.5",
        "model_display": "Claude Haiku 5.5",
-       "priority": 0.5898,
+       "priority": 0.5804,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.533,
+        "public_norm": 0.512,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "max",
           "score": 40.0,
-          "norm": 0.517,
-          "norm_before_discount": 0.517,
+          "norm": 0.495,
+          "norm_before_discount": 0.495,
           "harness_relation": "own",
           "harness_factor": 1.0,
           "leaderboard_name": "Haiku 5.5 (max)",
@@ -6466,9 +6421,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "high",
-          "score": 0.05512835420528789,
-          "norm": 0.612,
-          "norm_before_discount": 0.612,
+          "score": 0.05128408380992508,
+          "norm": 0.596,
+          "norm_before_discount": 0.596,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -6497,22 +6452,22 @@
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-hydrogen",
        "model_display": "Gemini 4 Hydrogen",
-       "priority": 0.505,
+       "priority": 0.4969,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.559,
+        "public_norm": 0.541,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "high",
           "score": 56.36,
-          "norm": 0.659,
-          "norm_before_discount": 0.824,
+          "norm": 0.63,
+          "norm_before_discount": 0.788,
           "harness_relation": "other",
           "harness_factor": 0.8,
           "leaderboard_name": "Gemini 4 Hydrogen (high)",
@@ -6522,9 +6477,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "xhigh",
-          "score": -0.05487006705122591,
-          "norm": 0.059,
-          "norm_before_discount": 0.059,
+          "score": -0.048360329861778434,
+          "norm": 0.097,
+          "norm_before_discount": 0.097,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -6553,22 +6508,22 @@
        "engine_name": "Grok CLI",
        "model": "grok-4.6",
        "model_display": "Grok 4.6",
-       "priority": 0.3352,
+       "priority": 0.3338,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.253,
+        "public_norm": 0.25,
         "public_default": false,
         "public_metrics": {
          "terminal_bench_4_accuracy": {
           "source": "terminal-bench",
           "level": "none",
           "score": 20.3,
-          "norm": 0.148,
-          "norm_before_discount": 0.148,
+          "norm": 0.141,
+          "norm_before_discount": 0.141,
           "harness_relation": "own",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.6 (none)",
@@ -6578,9 +6533,9 @@
          "arena_agent_bash_reliability_overall": {
           "source": "arena-agent-bash-reliability",
           "level": "xhigh",
-          "score": 0.08816244413377988,
-          "norm": 0.778,
-          "norm_before_discount": 0.778,
+          "score": 0.09127024841986192,
+          "norm": 0.796,
+          "norm_before_discount": 0.796,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.6 (xHigh)",
@@ -6784,7 +6739,7 @@
         "arena_agent_overall": {
          "source": "arena-agent-overall",
          "level": "max",
-         "score": 0.3341368820759325,
+         "score": 0.32926081971629273,
          "norm": 1.0,
          "norm_before_discount": 1.0,
          "harness_relation": "model-only",
@@ -6796,7 +6751,7 @@
         "arena_agent_steerability_overall": {
          "source": "arena-agent-steerability",
          "level": "max",
-         "score": 0.23212392353108183,
+         "score": 0.2230180209383753,
          "norm": 1.0,
          "norm_before_discount": 1.0,
          "harness_relation": "model-only",
@@ -6808,7 +6763,7 @@
         "arena_agent_task_outcome_explicit_overall": {
          "source": "arena-agent-task-completion",
          "level": "max",
-         "score": 0.22183735440063568,
+         "score": 0.21181696575921827,
          "norm": 1.0,
          "norm_before_discount": 1.0,
          "harness_relation": "model-only",
@@ -6840,22 +6795,22 @@
        "engine_name": "Claude Code",
        "model": "claude-opus-5.5",
        "model_display": "Claude Opus 5.5",
-       "priority": 0.5851,
+       "priority": 0.6039,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.803,
+        "public_norm": 0.845,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "max",
-          "score": 0.24706354337665887,
-          "norm": 0.74,
-          "norm_before_discount": 0.74,
+          "score": 0.2596633778399915,
+          "norm": 0.791,
+          "norm_before_discount": 0.791,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -6865,9 +6820,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "max",
-          "score": 0.18384603280610556,
-          "norm": 0.826,
-          "norm_before_discount": 0.826,
+          "score": 0.18521448692856274,
+          "norm": 0.856,
+          "norm_before_discount": 0.856,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -6877,9 +6832,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "max",
-          "score": 0.18741692472335092,
-          "norm": 0.844,
-          "norm_before_discount": 0.844,
+          "score": 0.18795542664877518,
+          "norm": 0.889,
+          "norm_before_discount": 0.889,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -6908,22 +6863,22 @@
        "engine_name": "Antigravity CLI",
        "model": "claude-opus-5.5",
        "model_display": "Claude Opus 5.5",
-       "priority": 0.5812,
+       "priority": 0.6,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.803,
+        "public_norm": 0.845,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "max",
-          "score": 0.24706354337665887,
-          "norm": 0.74,
-          "norm_before_discount": 0.74,
+          "score": 0.2596633778399915,
+          "norm": 0.791,
+          "norm_before_discount": 0.791,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -6933,9 +6888,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "max",
-          "score": 0.18384603280610556,
-          "norm": 0.826,
-          "norm_before_discount": 0.826,
+          "score": 0.18521448692856274,
+          "norm": 0.856,
+          "norm_before_discount": 0.856,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -6945,9 +6900,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "max",
-          "score": 0.18741692472335092,
-          "norm": 0.844,
-          "norm_before_discount": 0.844,
+          "score": 0.18795542664877518,
+          "norm": 0.889,
+          "norm_before_discount": 0.889,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Opus 5.5 (Max)",
@@ -6972,26 +6927,95 @@
        }
       },
       {
+       "engine": "codex",
+       "engine_name": "Codex CLI",
+       "model": "gpt-6.3-astra",
+       "model_display": "GPT-6.3 Astra",
+       "priority": 0.5348,
+       "status": [
+        "unproven"
+       ],
+       "successor_of": "gpt-6.2-astra",
+       "rank_rule": "evidence",
+       "tie_broken": false,
+       "inputs": {
+        "public_norm": 0.854,
+        "public_default": false,
+        "public_metrics": {
+         "arena_agent_overall": {
+          "source": "arena-agent-overall",
+          "level": "max",
+          "score": 0.28393903573407536,
+          "norm": 0.864,
+          "norm_before_discount": 0.864,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "GPT-6.3 Astra (Max)",
+          "harness": "",
+          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
+         },
+         "arena_agent_steerability_overall": {
+          "source": "arena-agent-steerability",
+          "level": "max",
+          "score": 0.1754284148153396,
+          "norm": 0.819,
+          "norm_before_discount": 0.819,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "GPT-6.3 Astra (Max)",
+          "harness": "",
+          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
+         },
+         "arena_agent_task_outcome_explicit_overall": {
+          "source": "arena-agent-task-completion",
+          "level": "max",
+          "score": 0.18605397130681156,
+          "norm": 0.88,
+          "norm_before_discount": 0.88,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "GPT-6.3 Astra (Max)",
+          "harness": "",
+          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
+         }
+        },
+        "own_success": 0.5,
+        "own_jobs": 2,
+        "own_success_rate": 0.5,
+        "own_success_default": true,
+        "own_median_minutes": 6.5,
+        "speed_rank": 0.0,
+        "speed_source": "own median minutes",
+        "cost_rank": 0.17,
+        "cost_source": "list price",
+        "cost_default": false,
+        "cost_tier": "$$$$",
+        "price_blended_per_mtok": 16.0,
+        "effort": "medium",
+        "effort_source": "default"
+       }
+      },
+      {
        "engine": "agy",
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-neon",
        "model_display": "Gemini 4 Neon",
-       "priority": 0.5649,
+       "priority": 0.587,
        "status": [
         "unproven"
        ],
-       "rank_rule": "tie",
-       "tie_broken": true,
+       "rank_rule": null,
+       "tie_broken": false,
        "inputs": {
-        "public_norm": 0.745,
+        "public_norm": 0.794,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "xhigh",
-          "score": 0.21312605906605425,
-          "norm": 0.638,
-          "norm_before_discount": 0.638,
+          "score": 0.21684981622411825,
+          "norm": 0.663,
+          "norm_before_discount": 0.663,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Neon (xHigh)",
@@ -7001,9 +7025,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "xhigh",
-          "score": 0.17150372890616156,
-          "norm": 0.781,
-          "norm_before_discount": 0.781,
+          "score": 0.16772055597795404,
+          "norm": 0.789,
+          "norm_before_discount": 0.789,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Neon (xHigh)",
@@ -7013,9 +7037,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "xhigh",
-          "score": 0.18102993921327581,
-          "norm": 0.815,
-          "norm_before_discount": 0.815,
+          "score": 0.19643228131512502,
+          "norm": 0.929,
+          "norm_before_discount": 0.929,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Neon (xHigh)",
@@ -7044,22 +7068,22 @@
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-carbon",
        "model_display": "Gemini 4 Carbon",
-       "priority": 0.5411,
+       "priority": 0.5546,
        "status": [
         "unproven"
        ],
        "rank_rule": "evidence",
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.714,
+        "public_norm": 0.744,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "high",
-          "score": 0.2042052363119871,
-          "norm": 0.611,
-          "norm_before_discount": 0.611,
+          "score": 0.20705692190826322,
+          "norm": 0.633,
+          "norm_before_discount": 0.633,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -7069,9 +7093,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "high",
-          "score": 0.1674674669687401,
-          "norm": 0.767,
-          "norm_before_discount": 0.767,
+          "score": 0.159520022551757,
+          "norm": 0.758,
+          "norm_before_discount": 0.758,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -7081,9 +7105,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "high",
-          "score": 0.16963622517686427,
-          "norm": 0.763,
-          "norm_before_discount": 0.763,
+          "score": 0.17730274614511254,
+          "norm": 0.84,
+          "norm_before_discount": 0.84,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Carbon (High)",
@@ -7108,94 +7132,26 @@
        }
       },
       {
-       "engine": "codex",
-       "engine_name": "Codex CLI",
-       "model": "gpt-6.2-sol",
-       "model_display": "GPT-6.2 Sol",
-       "priority": 0.4983,
-       "status": [
-        "proven"
-       ],
-       "rank_rule": "tie",
-       "tie_broken": true,
-       "inputs": {
-        "public_norm": 0.453,
-        "public_default": false,
-        "public_metrics": {
-         "arena_agent_overall": {
-          "source": "arena-agent-overall",
-          "level": "max",
-          "score": 0.1135008199693361,
-          "norm": 0.34,
-          "norm_before_discount": 0.34,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Sol (Max)",
-          "harness": "",
-          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
-         },
-         "arena_agent_steerability_overall": {
-          "source": "arena-agent-steerability",
-          "level": "max",
-          "score": 0.11648060618680617,
-          "norm": 0.583,
-          "norm_before_discount": 0.583,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Sol (Max)",
-          "harness": "",
-          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
-         },
-         "arena_agent_task_outcome_explicit_overall": {
-          "source": "arena-agent-task-completion",
-          "level": "max",
-          "score": 0.09708497355264634,
-          "norm": 0.435,
-          "norm_before_discount": 0.435,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Sol (Max)",
-          "harness": "",
-          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
-         }
-        },
-        "own_success": 0.5,
-        "own_jobs": 7,
-        "own_success_rate": 0.857,
-        "own_success_default": true,
-        "own_median_minutes": 2.6,
-        "speed_rank": 0.5,
-        "speed_source": "own median minutes",
-        "cost_rank": 0.63,
-        "cost_source": "own jobs",
-        "cost_default": false,
-        "cost_tier": "$$$",
-        "price_blended_per_mtok": 4.0,
-        "effort": "medium",
-        "effort_source": "default"
-       }
-      },
-      {
        "engine": "agy",
        "engine_name": "Antigravity CLI",
        "model": "gemini-4-hydrogen",
        "model_display": "Gemini 4 Hydrogen",
-       "priority": 0.5193,
+       "priority": 0.5288,
        "status": [
         "unproven"
        ],
        "rank_rule": "tie",
        "tie_broken": true,
        "inputs": {
-        "public_norm": 0.591,
+        "public_norm": 0.612,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "xhigh",
-          "score": 0.16162852772914094,
-          "norm": 0.484,
-          "norm_before_discount": 0.484,
+          "score": 0.16450031870947765,
+          "norm": 0.506,
+          "norm_before_discount": 0.506,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -7205,9 +7161,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "xhigh",
-          "score": 0.13506465413427082,
-          "norm": 0.65,
-          "norm_before_discount": 0.65,
+          "score": 0.12467106892437851,
+          "norm": 0.625,
+          "norm_before_discount": 0.625,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -7217,9 +7173,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "xhigh",
-          "score": 0.14209058974555144,
-          "norm": 0.639,
-          "norm_before_discount": 0.639,
+          "score": 0.14818726627210999,
+          "norm": 0.705,
+          "norm_before_discount": 0.705,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Gemini 4 Hydrogen (xHigh)",
@@ -7248,22 +7204,22 @@
        "engine_name": "Claude Code",
        "model": "claude-sonnet-5.5",
        "model_display": "Claude Sonnet 5.5",
-       "priority": 0.5201,
+       "priority": 0.5219,
        "status": [
         "unproven"
        ],
        "rank_rule": "tie",
        "tie_broken": true,
        "inputs": {
-        "public_norm": 0.606,
+        "public_norm": 0.61,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "max",
-          "score": 0.18048414645461927,
-          "norm": 0.54,
-          "norm_before_discount": 0.54,
+          "score": 0.1747700118966848,
+          "norm": 0.537,
+          "norm_before_discount": 0.537,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -7273,9 +7229,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "max",
-          "score": 0.13762661552056143,
-          "norm": 0.659,
-          "norm_before_discount": 0.659,
+          "score": 0.136080088182431,
+          "norm": 0.669,
+          "norm_before_discount": 0.669,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -7285,9 +7241,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "max",
-          "score": 0.13773783083206237,
-          "norm": 0.619,
-          "norm_before_discount": 0.619,
+          "score": 0.13069850136654104,
+          "norm": 0.624,
+          "norm_before_discount": 0.624,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -7316,22 +7272,22 @@
        "engine_name": "Antigravity CLI",
        "model": "claude-sonnet-5.5",
        "model_display": "Claude Sonnet 5.5",
-       "priority": 0.5163,
+       "priority": 0.5181,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.606,
+        "public_norm": 0.61,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "max",
-          "score": 0.18048414645461927,
-          "norm": 0.54,
-          "norm_before_discount": 0.54,
+          "score": 0.1747700118966848,
+          "norm": 0.537,
+          "norm_before_discount": 0.537,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -7341,9 +7297,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "max",
-          "score": 0.13762661552056143,
-          "norm": 0.659,
-          "norm_before_discount": 0.659,
+          "score": 0.136080088182431,
+          "norm": 0.669,
+          "norm_before_discount": 0.669,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -7353,9 +7309,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "max",
-          "score": 0.13773783083206237,
-          "norm": 0.619,
-          "norm_before_discount": 0.619,
+          "score": 0.13069850136654104,
+          "norm": 0.624,
+          "norm_before_discount": 0.624,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Sonnet 5.5 (Max)",
@@ -7382,73 +7338,137 @@
       {
        "engine": "codex",
        "engine_name": "Codex CLI",
-       "model": "gpt-6.3-astra",
-       "model_display": "GPT-6.3 Astra",
-       "priority": 0.3598,
+       "model": "gpt-6.2-sol",
+       "model_display": "GPT-6.2 Sol",
+       "priority": 0.4236,
        "status": [
-        "unproven"
+        "proven"
        ],
-       "successor_of": "gpt-6.2-astra",
-       "rank_rule": "evidence",
-       "tie_broken": false,
+       "rank_rule": "tie",
+       "tie_broken": true,
        "inputs": {
-        "public_norm": 0.465,
+        "public_norm": 0.287,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "max",
-          "score": 0.13548091933604017,
-          "norm": 0.406,
-          "norm_before_discount": 0.406,
+          "score": 0.06696668912489485,
+          "norm": 0.213,
+          "norm_before_discount": 0.213,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Astra (Max)",
-          "inherited_from": "gpt-6.2-astra",
+          "leaderboard_name": "GPT-6.2 Sol (Max)",
           "harness": "",
           "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
          },
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "max",
-          "score": 0.09901815114668261,
-          "norm": 0.52,
-          "norm_before_discount": 0.52,
+          "score": 0.06446121512875919,
+          "norm": 0.396,
+          "norm_before_discount": 0.396,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Astra (Max)",
-          "inherited_from": "gpt-6.2-astra",
+          "leaderboard_name": "GPT-6.2 Sol (Max)",
           "harness": "",
           "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
          },
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "max",
-          "score": 0.1047403277023411,
-          "norm": 0.469,
-          "norm_before_discount": 0.469,
+          "score": 0.05075061608314735,
+          "norm": 0.253,
+          "norm_before_discount": 0.253,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
-          "leaderboard_name": "GPT-6.2 Astra (Max)",
-          "inherited_from": "gpt-6.2-astra",
+          "leaderboard_name": "GPT-6.2 Sol (Max)",
           "harness": "",
           "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
          }
         },
         "own_success": 0.5,
-        "own_jobs": 2,
-        "own_success_rate": 0.5,
+        "own_jobs": 7,
+        "own_success_rate": 0.857,
         "own_success_default": true,
-        "own_median_minutes": 6.5,
-        "speed_rank": 0.0,
+        "own_median_minutes": 2.6,
+        "speed_rank": 0.5,
         "speed_source": "own median minutes",
-        "cost_rank": 0.17,
-        "cost_source": "list price",
+        "cost_rank": 0.63,
+        "cost_source": "own jobs",
         "cost_default": false,
-        "cost_tier": "$$$$",
-        "price_blended_per_mtok": 16.0,
+        "cost_tier": "$$$",
+        "price_blended_per_mtok": 4.0,
         "effort": "medium",
         "effort_source": "default"
+       }
+      },
+      {
+       "engine": "grok",
+       "engine_name": "Grok CLI",
+       "model": "grok-4.7",
+       "model_display": "Grok 4.7",
+       "priority": 0.2686,
+       "status": [
+        "unproven"
+       ],
+       "rank_rule": "evidence",
+       "tie_broken": false,
+       "inputs": {
+        "public_norm": 0.105,
+        "public_default": false,
+        "public_metrics": {
+         "arena_agent_overall": {
+          "source": "arena-agent-overall",
+          "level": "xhigh",
+          "score": 0.020354123244499284,
+          "norm": 0.073,
+          "norm_before_discount": 0.073,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "Grok 4.7 (xHigh)",
+          "harness": "",
+          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
+         },
+         "arena_agent_steerability_overall": {
+          "source": "arena-agent-steerability",
+          "level": "xhigh",
+          "score": -0.039367574801371596,
+          "norm": 0.0,
+          "norm_before_discount": 0.0,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "Grok 4.7 (xHigh)",
+          "harness": "",
+          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
+         },
+         "arena_agent_task_outcome_explicit_overall": {
+          "source": "arena-agent-task-completion",
+          "level": "xhigh",
+          "score": 0.04819755146685423,
+          "norm": 0.241,
+          "norm_before_discount": 0.241,
+          "harness_relation": "model-only",
+          "harness_factor": 1.0,
+          "leaderboard_name": "Grok 4.7 (xHigh)",
+          "harness": "",
+          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
+         }
+        },
+        "own_success": 0.5,
+        "own_jobs": 0,
+        "own_success_rate": null,
+        "own_success_default": true,
+        "own_median_minutes": null,
+        "speed_rank": 0.5,
+        "speed_source": "default",
+        "cost_rank": 0.142,
+        "cost_source": "list price",
+        "cost_default": false,
+        "cost_tier": "$$$",
+        "price_blended_per_mtok": 3.0,
+        "effort": "medium",
+        "effort_source": "config"
        }
       },
       {
@@ -7456,22 +7476,22 @@
        "engine_name": "Claude Code",
        "model": "claude-haiku-5.5",
        "model_display": "Claude Haiku 5.5",
-       "priority": 0.4569,
+       "priority": 0.4493,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.071,
+        "public_norm": 0.054,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "high",
-          "score": 0.0017838990191343627,
-          "norm": 0.006,
-          "norm_before_discount": 0.006,
+          "score": -0.004065905377141389,
+          "norm": 0.0,
+          "norm_before_discount": 0.0,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -7481,9 +7501,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "high",
-          "score": 0.01164535947116535,
-          "norm": 0.204,
-          "norm_before_discount": 0.204,
+          "score": 0.0031466342823474602,
+          "norm": 0.162,
+          "norm_before_discount": 0.162,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -7493,9 +7513,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "high",
-          "score": 0.002197021702466939,
-          "norm": 0.004,
-          "norm_before_discount": 0.004,
+          "score": -0.003759342347165462,
+          "norm": 0.0,
+          "norm_before_discount": 0.0,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Claude Haiku 5.5 (High)",
@@ -7522,92 +7542,24 @@
       {
        "engine": "grok",
        "engine_name": "Grok CLI",
-       "model": "grok-4.7",
-       "model_display": "Grok 4.7",
-       "priority": 0.2568,
-       "status": [
-        "unproven"
-       ],
-       "rank_rule": "tie",
-       "tie_broken": true,
-       "inputs": {
-        "public_norm": 0.079,
-        "public_default": false,
-        "public_metrics": {
-         "arena_agent_overall": {
-          "source": "arena-agent-overall",
-          "level": "xhigh",
-          "score": 0.014932492291410842,
-          "norm": 0.045,
-          "norm_before_discount": 0.045,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "Grok 4.7 (xHigh)",
-          "harness": "",
-          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent"
-         },
-         "arena_agent_steerability_overall": {
-          "source": "arena-agent-steerability",
-          "level": "xhigh",
-          "score": -0.044906756337264875,
-          "norm": 0.0,
-          "norm_before_discount": 0.0,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "Grok 4.7 (xHigh)",
-          "harness": "",
-          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_steerability"
-         },
-         "arena_agent_task_outcome_explicit_overall": {
-          "source": "arena-agent-task-completion",
-          "level": "xhigh",
-          "score": 0.0433780993340771,
-          "norm": 0.191,
-          "norm_before_discount": 0.191,
-          "harness_relation": "model-only",
-          "harness_factor": 1.0,
-          "leaderboard_name": "Grok 4.7 (xHigh)",
-          "harness": "",
-          "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_task_outcome_explicit"
-         }
-        },
-        "own_success": 0.5,
-        "own_jobs": 0,
-        "own_success_rate": null,
-        "own_success_default": true,
-        "own_median_minutes": null,
-        "speed_rank": 0.5,
-        "speed_source": "default",
-        "cost_rank": 0.142,
-        "cost_source": "list price",
-        "cost_default": false,
-        "cost_tier": "$$$",
-        "price_blended_per_mtok": 3.0,
-        "effort": "medium",
-        "effort_source": "config"
-       }
-      },
-      {
-       "engine": "grok",
-       "engine_name": "Grok CLI",
        "model": "grok-4.6",
        "model_display": "Grok 4.6",
-       "priority": 0.2339,
+       "priority": 0.2429,
        "status": [
         "unproven"
        ],
        "rank_rule": null,
        "tie_broken": false,
        "inputs": {
-        "public_norm": 0.028,
+        "public_norm": 0.048,
         "public_default": false,
         "public_metrics": {
          "arena_agent_overall": {
           "source": "arena-agent-overall",
           "level": "xhigh",
-          "score": -0.00021114654429669924,
-          "norm": 0.0,
-          "norm_before_discount": 0.0,
+          "score": 0.001581075266462823,
+          "norm": 0.017,
+          "norm_before_discount": 0.017,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.6 (xHigh)",
@@ -7617,9 +7569,9 @@
          "arena_agent_steerability_overall": {
           "source": "arena-agent-steerability",
           "level": "xhigh",
-          "score": -0.021922033458957546,
-          "norm": 0.083,
-          "norm_before_discount": 0.083,
+          "score": -0.02136323920830041,
+          "norm": 0.069,
+          "norm_before_discount": 0.069,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.6 (xHigh)",
@@ -7629,9 +7581,9 @@
          "arena_agent_task_outcome_explicit_overall": {
           "source": "arena-agent-task-completion",
           "level": "xhigh",
-          "score": 0.001213605488890157,
-          "norm": 0.0,
-          "norm_before_discount": 0.0,
+          "score": 0.00901268540890321,
+          "norm": 0.059,
+          "norm_before_discount": 0.059,
           "harness_relation": "model-only",
           "harness_factor": 1.0,
           "leaderboard_name": "Grok 4.6 (xHigh)",
@@ -7665,41 +7617,41 @@
       "name": "Arena Agent: overall score",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "Claude Sonnet 5.5",
+      "as_of": "2026-12-14",
+      "model": "Claude Opus 5.5",
       "ranked": true,
       "from": "high",
       "to": "max",
-      "from_raw": 0.09,
-      "to_raw": 0.18,
-      "gain": 0.09
+      "from_raw": 0.181,
+      "to_raw": 0.26,
+      "gain": 0.079
      },
      {
       "source": "arena-agent-overall",
       "name": "Arena Agent: overall score",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "Claude Opus 5.5",
+      "as_of": "2026-12-14",
+      "model": "Claude Sonnet 5.5",
       "ranked": true,
       "from": "high",
       "to": "max",
-      "from_raw": 0.175,
-      "to_raw": 0.247,
-      "gain": 0.072
+      "from_raw": 0.111,
+      "to_raw": 0.175,
+      "gain": 0.064
      },
      {
       "source": "arena-agent-bash-reliability",
       "name": "Arena Agent: bash reliability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Sonnet 5.5",
       "ranked": true,
       "from": "high",
       "to": "max",
-      "from_raw": 0.049,
-      "to_raw": 0.12,
+      "from_raw": 0.048,
+      "to_raw": 0.119,
       "gain": 0.071
      },
      {
@@ -7707,69 +7659,69 @@
       "name": "Arena Agent: bash reliability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Opus 5.5",
       "ranked": true,
       "from": "high",
       "to": "max",
-      "from_raw": 0.104,
+      "from_raw": 0.103,
       "to_raw": 0.132,
-      "gain": 0.028
+      "gain": 0.029
      },
      {
       "source": "arena-agent-task-completion",
       "name": "Arena Agent: Task Completion",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Sonnet 5.5",
       "ranked": true,
       "from": "high",
       "to": "max",
-      "from_raw": 0.054,
-      "to_raw": 0.138,
-      "gain": 0.084
+      "from_raw": 0.059,
+      "to_raw": 0.131,
+      "gain": 0.072
      },
      {
       "source": "arena-agent-task-completion",
       "name": "Arena Agent: Task Completion",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Opus 5.5",
       "ranked": true,
       "from": "high",
       "to": "max",
-      "from_raw": 0.123,
-      "to_raw": 0.187,
-      "gain": 0.064
+      "from_raw": 0.122,
+      "to_raw": 0.188,
+      "gain": 0.066
      },
      {
       "source": "arena-agent-steerability",
       "name": "Arena Agent: Steerability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
+      "model": "Claude Opus 5.5",
+      "ranked": true,
+      "from": "high",
+      "to": "max",
+      "from_raw": 0.141,
+      "to_raw": 0.185,
+      "gain": 0.044
+     },
+     {
+      "source": "arena-agent-steerability",
+      "name": "Arena Agent: Steerability",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
       "model": "Claude Sonnet 5.5",
       "ranked": true,
       "from": "high",
       "to": "max",
-      "from_raw": 0.093,
-      "to_raw": 0.138,
-      "gain": 0.045
-     },
-     {
-      "source": "arena-agent-steerability",
-      "name": "Arena Agent: Steerability",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "Claude Opus 5.5",
-      "ranked": true,
-      "from": "high",
-      "to": "max",
-      "from_raw": 0.143,
-      "to_raw": 0.184,
+      "from_raw": 0.095,
+      "to_raw": 0.136,
       "gain": 0.041
      },
      {
@@ -7777,7 +7729,7 @@
       "name": "Terminal-Bench 4.0",
       "url": "https://www.tbench.ai/",
       "unit": "%",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GLM-5.3-Flash",
       "ranked": false,
       "from": "none",
@@ -7791,209 +7743,181 @@
       "name": "Arena Agent: overall score",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GPT-6.1 Terra",
       "ranked": false,
       "from": "medium",
       "to": "max",
-      "from_raw": 0.052,
-      "to_raw": 0.131,
-      "gain": 0.079
+      "from_raw": 0.057,
+      "to_raw": 0.135,
+      "gain": 0.078
      },
      {
       "source": "arena-agent-overall",
       "name": "Arena Agent: overall score",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GPT-6 Luna",
       "ranked": false,
       "from": "low",
       "to": "medium",
-      "from_raw": -0.085,
-      "to_raw": -0.039,
-      "gain": 0.046
+      "from_raw": -0.092,
+      "to_raw": -0.044,
+      "gain": 0.048
      },
      {
       "source": "arena-agent-overall",
       "name": "Arena Agent: overall score",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
+      "model": "GPT-6.1 Sol",
+      "ranked": false,
+      "from": "medium",
+      "to": "max",
+      "from_raw": 0.095,
+      "to_raw": 0.135,
+      "gain": 0.04
+     },
+     {
+      "source": "arena-agent-overall",
+      "name": "Arena Agent: overall score",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
       "model": "GPT-6 Luna",
       "ranked": false,
       "from": "medium",
       "to": "max",
-      "from_raw": -0.039,
-      "to_raw": -0.001,
+      "from_raw": -0.044,
+      "to_raw": -0.006,
       "gain": 0.038
      },
      {
-      "source": "arena-agent-overall",
-      "name": "Arena Agent: overall score",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6.1 Sol",
-      "ranked": false,
-      "from": "medium",
-      "to": "max",
-      "from_raw": 0.107,
-      "to_raw": 0.137,
-      "gain": 0.03
-     },
-     {
       "source": "arena-agent-bash-reliability",
       "name": "Arena Agent: bash reliability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GPT-6 Luna",
       "ranked": false,
       "from": "low",
       "to": "medium",
-      "from_raw": -0.004,
-      "to_raw": 0.046,
-      "gain": 0.05
+      "from_raw": -0.011,
+      "to_raw": 0.043,
+      "gain": 0.054
      },
      {
       "source": "arena-agent-bash-reliability",
       "name": "Arena Agent: bash reliability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GPT-6 Luna",
       "ranked": false,
       "from": "medium",
       "to": "max",
-      "from_raw": 0.046,
-      "to_raw": 0.074,
-      "gain": 0.028
-     },
-     {
-      "source": "arena-agent-bash-reliability",
-      "name": "Arena Agent: bash reliability",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6.1 Terra",
-      "ranked": false,
-      "from": "medium",
-      "to": "max",
-      "from_raw": 0.104,
-      "to_raw": 0.122,
-      "gain": 0.018
-     },
-     {
-      "source": "arena-agent-bash-reliability",
-      "name": "Arena Agent: bash reliability",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6.1 Sol",
-      "ranked": false,
-      "from": "medium",
-      "to": "max",
-      "from_raw": 0.049,
-      "to_raw": 0.046,
-      "gain": -0.003
-     },
-     {
-      "source": "arena-agent-task-completion",
-      "name": "Arena Agent: Task Completion",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6.1 Terra",
-      "ranked": false,
-      "from": "medium",
-      "to": "max",
-      "from_raw": -0.01,
+      "from_raw": 0.043,
       "to_raw": 0.072,
-      "gain": 0.082
-     },
-     {
-      "source": "arena-agent-task-completion",
-      "name": "Arena Agent: Task Completion",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6 Luna",
-      "ranked": false,
-      "from": "low",
-      "to": "medium",
-      "from_raw": -0.139,
-      "to_raw": -0.069,
-      "gain": 0.07
-     },
-     {
-      "source": "arena-agent-task-completion",
-      "name": "Arena Agent: Task Completion",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6 Luna",
-      "ranked": false,
-      "from": "medium",
-      "to": "max",
-      "from_raw": -0.069,
-      "to_raw": -0.013,
-      "gain": 0.056
-     },
-     {
-      "source": "arena-agent-task-completion",
-      "name": "Arena Agent: Task Completion",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6.1 Sol",
-      "ranked": false,
-      "from": "medium",
-      "to": "max",
-      "from_raw": 0.075,
-      "to_raw": 0.104,
       "gain": 0.029
      },
      {
-      "source": "arena-agent-steerability",
-      "name": "Arena Agent: Steerability",
+      "source": "arena-agent-bash-reliability",
+      "name": "Arena Agent: bash reliability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
-      "model": "GPT-6 Luna",
-      "ranked": false,
-      "from": "low",
-      "to": "medium",
-      "from_raw": -0.031,
-      "to_raw": -0.0,
-      "gain": 0.031
-     },
-     {
-      "source": "arena-agent-steerability",
-      "name": "Arena Agent: Steerability",
-      "url": "https://arena.ai/blog/agent-arena-methodology/",
-      "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GPT-6.1 Terra",
       "ranked": false,
       "from": "medium",
       "to": "max",
-      "from_raw": 0.101,
-      "to_raw": 0.127,
-      "gain": 0.026
+      "from_raw": 0.105,
+      "to_raw": 0.125,
+      "gain": 0.02
+     },
+     {
+      "source": "arena-agent-bash-reliability",
+      "name": "Arena Agent: bash reliability",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
+      "model": "GPT-6.1 Sol",
+      "ranked": false,
+      "from": "medium",
+      "to": "max",
+      "from_raw": 0.053,
+      "to_raw": 0.054,
+      "gain": 0.001
+     },
+     {
+      "source": "arena-agent-task-completion",
+      "name": "Arena Agent: Task Completion",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
+      "model": "GPT-6.1 Terra",
+      "ranked": false,
+      "from": "medium",
+      "to": "max",
+      "from_raw": -0.003,
+      "to_raw": 0.097,
+      "gain": 0.1
+     },
+     {
+      "source": "arena-agent-task-completion",
+      "name": "Arena Agent: Task Completion",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
+      "model": "GPT-6 Luna",
+      "ranked": false,
+      "from": "low",
+      "to": "medium",
+      "from_raw": -0.157,
+      "to_raw": -0.085,
+      "gain": 0.072
+     },
+     {
+      "source": "arena-agent-task-completion",
+      "name": "Arena Agent: Task Completion",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
+      "model": "GPT-6 Luna",
+      "ranked": false,
+      "from": "medium",
+      "to": "max",
+      "from_raw": -0.085,
+      "to_raw": -0.021,
+      "gain": 0.064
+     },
+     {
+      "source": "arena-agent-task-completion",
+      "name": "Arena Agent: Task Completion",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
+      "model": "GPT-6.1 Sol",
+      "ranked": false,
+      "from": "medium",
+      "to": "max",
+      "from_raw": 0.059,
+      "to_raw": 0.117,
+      "gain": 0.058
      },
      {
       "source": "arena-agent-steerability",
       "name": "Arena Agent: Steerability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "GPT-6 Luna",
       "ranked": false,
       "from": "medium",
       "to": "max",
-      "from_raw": -0.0,
-      "to_raw": 0.025,
+      "from_raw": -0.004,
+      "to_raw": 0.021,
       "gain": 0.025
      },
      {
@@ -8001,14 +7925,42 @@
       "name": "Arena Agent: Steerability",
       "url": "https://arena.ai/blog/agent-arena-methodology/",
       "unit": "IPS score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
+      "model": "GPT-6.1 Terra",
+      "ranked": false,
+      "from": "medium",
+      "to": "max",
+      "from_raw": 0.091,
+      "to_raw": 0.115,
+      "gain": 0.024
+     },
+     {
+      "source": "arena-agent-steerability",
+      "name": "Arena Agent: Steerability",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
+      "model": "GPT-6 Luna",
+      "ranked": false,
+      "from": "low",
+      "to": "medium",
+      "from_raw": -0.026,
+      "to_raw": -0.004,
+      "gain": 0.022
+     },
+     {
+      "source": "arena-agent-steerability",
+      "name": "Arena Agent: Steerability",
+      "url": "https://arena.ai/blog/agent-arena-methodology/",
+      "unit": "IPS score",
+      "as_of": "2026-12-14",
       "model": "GPT-6.1 Sol",
       "ranked": false,
       "from": "medium",
       "to": "max",
-      "from_raw": 0.113,
-      "to_raw": 0.103,
-      "gain": -0.01
+      "from_raw": 0.105,
+      "to_raw": 0.096,
+      "gain": -0.009
      }
     ],
     "own_jobs": [
@@ -8026,11 +7978,11 @@
         "median_output_tokens": 8930
        },
        "high": {
-        "jobs": 29,
-        "finished": 27,
-        "finished_rate": 0.931,
+        "jobs": 22,
+        "finished": 20,
+        "finished_rate": 0.909,
         "median_turns": 1,
-        "median_output_tokens": 28367
+        "median_output_tokens": 24344
        }
       }
      },
@@ -8088,6 +8040,18 @@
     ],
     "own_levels": [
      {
+      "engine": "claude",
+      "engine_name": "Claude Code",
+      "model": "claude-sonnet-5.5",
+      "model_display": "Claude Sonnet 5.5",
+      "level": "medium",
+      "jobs": 34,
+      "finished": 21,
+      "finished_rate": 0.618,
+      "median_turns": 20,
+      "median_output_tokens": 12407
+     },
+     {
       "engine": "codex",
       "engine_name": "Codex CLI",
       "model": "gpt-6.1-sol",
@@ -8105,23 +8069,11 @@
       "model": "gpt-6.1-sol",
       "model_display": "GPT-6.1 Sol",
       "level": "high",
-      "jobs": 29,
-      "finished": 27,
-      "finished_rate": 0.931,
+      "jobs": 22,
+      "finished": 20,
+      "finished_rate": 0.909,
       "median_turns": 1,
-      "median_output_tokens": 28367
-     },
-     {
-      "engine": "claude",
-      "engine_name": "Claude Code",
-      "model": "claude-sonnet-5.5",
-      "model_display": "Claude Sonnet 5.5",
-      "level": "medium",
-      "jobs": 34,
-      "finished": 21,
-      "finished_rate": 0.618,
-      "median_turns": 20,
-      "median_output_tokens": 12407
+      "median_output_tokens": 24344
      },
      {
       "engine": "claude",
@@ -8210,7 +8162,7 @@
      "cost_ratio": 1.4
     },
     "summary_lead": "GPT-6.2 Sol, medium to high:",
-    "summary": "GPT-6.2 Sol, medium to high: +3.0 on the Artificial Analysis index (52.0 to 55.0) for 1.4 times the list-price cost per task ($0.41 to $0.56); it is the first choice here, and the index is general, not this kind of task. Boards: not enough data on medium to high (none scores one model at both); above high, +0.09 IPS score on Arena Agent: overall score (Claude Sonnet 5.5, high to max); +0.072 IPS score on Arena Agent: overall score (Claude Opus 5.5, high to max); and 6 more; cost per level comes only from Artificial Analysis (list price per task), and no source gives tokens. Our jobs (GPT-6.1 Sol in Codex CLI): 9 of 9 finished cleanly at medium, 27 of 29 at high; on the jobs each level was given (not the same jobs), median output tokens were 8,930 at medium and 28,367 at high."
+    "summary": "GPT-6.2 Sol, medium to high: +3.0 on the Artificial Analysis index (52.0 to 55.0) for 1.4 times the list-price cost per task ($0.41 to $0.56); it is the first choice here, and the index is general, not this kind of task. Boards: not enough data on medium to high (none scores one model at both); above high, +0.079 IPS score on Arena Agent: overall score (Claude Opus 5.5, high to max); +0.064 IPS score on Arena Agent: overall score (Claude Sonnet 5.5, high to max); and 6 more; cost per level comes only from Artificial Analysis (list price per task), and no source gives tokens. Our jobs (GPT-6.1 Sol in Codex CLI): 9 of 9 finished cleanly at medium, 20 of 22 at high; on the jobs each level was given (not the same jobs), median output tokens were 8,930 at medium and 24,344 at high."
    }
   },
   "research": {
@@ -9121,7 +9073,7 @@
       "name": "Arena Document",
       "url": "https://arena.ai/leaderboard/document",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Gemini 3.5 Flash",
       "ranked": false,
       "from": "medium",
@@ -10079,7 +10031,7 @@
       "name": "Arena Text: creative writing",
       "url": "https://arena.ai/leaderboard/text",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Opus 5",
       "ranked": false,
       "from": "high",
@@ -10093,7 +10045,7 @@
       "name": "Arena Text: creative writing",
       "url": "https://arena.ai/leaderboard/text",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Gemini 3.5 Flash",
       "ranked": false,
       "from": "medium",
@@ -10107,7 +10059,7 @@
       "name": "Arena Text",
       "url": "https://arena.ai/leaderboard/text",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Gemini 3.5 Flash",
       "ranked": false,
       "from": "medium",
@@ -10121,7 +10073,7 @@
       "name": "Arena Text",
       "url": "https://arena.ai/leaderboard/text",
       "unit": "Arena score",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-14",
       "model": "Claude Opus 5",
       "ranked": false,
       "from": "high",
@@ -10146,18 +10098,6 @@
       "median_output_tokens": 65975
      },
      {
-      "engine": "codex",
-      "engine_name": "Codex CLI",
-      "model": "gpt-6.1-sol",
-      "model_display": "GPT-6.1 Sol",
-      "level": "high",
-      "jobs": 7,
-      "finished": 7,
-      "finished_rate": 1.0,
-      "median_turns": 1,
-      "median_output_tokens": 5491
-     },
-     {
       "engine": "claude",
       "engine_name": "Claude Code",
       "model": "claude-opus-5.5",
@@ -10180,6 +10120,18 @@
       "finished_rate": 1.0,
       "median_turns": 1,
       "median_output_tokens": 21873
+     },
+     {
+      "engine": "codex",
+      "engine_name": "Codex CLI",
+      "model": "gpt-6.1-sol",
+      "model_display": "GPT-6.1 Sol",
+      "level": "high",
+      "jobs": 5,
+      "finished": 5,
+      "finished_rate": 1.0,
+      "median_turns": 1,
+      "median_output_tokens": 5350
      },
      {
       "engine": "codex",
@@ -10225,27 +10177,27 @@
     "level": "max"
    },
    "Arena WebDev": {
-    "raw": 1818,
+    "raw": 1817,
     "unit": "Arena score",
     "level": "xhigh"
    },
    "Arena Agent: overall score": {
-    "raw": 0.334,
+    "raw": 0.329,
     "unit": "IPS score",
     "level": "max"
    },
    "Arena Agent: bash reliability": {
-    "raw": 0.123,
+    "raw": 0.124,
     "unit": "IPS score",
     "level": "max"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.222,
+    "raw": 0.212,
     "unit": "IPS score",
     "level": "max"
    },
    "Arena Agent: Steerability": {
-    "raw": 0.232,
+    "raw": 0.223,
     "unit": "IPS score",
     "level": "max"
    },
@@ -10309,16 +10261,16 @@
     "level": "max"
    },
    "Arena Agent: overall score": {
-    "raw": 0.247,
+    "raw": 0.26,
     "unit": "IPS score",
     "level": "max",
     "variants": [
      {
-      "raw": 0.175,
+      "raw": 0.181,
       "level": "high"
      },
      {
-      "raw": 0.247,
+      "raw": 0.26,
       "level": "max"
      }
     ]
@@ -10329,7 +10281,7 @@
     "level": "max",
     "variants": [
      {
-      "raw": 0.104,
+      "raw": 0.103,
       "level": "high"
      },
      {
@@ -10339,31 +10291,31 @@
     ]
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.187,
+    "raw": 0.188,
     "unit": "IPS score",
     "level": "max",
     "variants": [
      {
-      "raw": 0.123,
+      "raw": 0.122,
       "level": "high"
      },
      {
-      "raw": 0.187,
+      "raw": 0.188,
       "level": "max"
      }
     ]
    },
    "Arena Agent: Steerability": {
-    "raw": 0.184,
+    "raw": 0.185,
     "unit": "IPS score",
     "level": "max",
     "variants": [
      {
-      "raw": 0.143,
+      "raw": 0.141,
       "level": "high"
      },
      {
-      "raw": 0.184,
+      "raw": 0.185,
       "level": "max"
      }
     ]
@@ -10428,76 +10380,76 @@
     "level": "xhigh"
    },
    "Arena WebDev": {
-    "raw": 1772,
+    "raw": 1771,
     "unit": "Arena score",
     "level": "xhigh",
     "variants": [
      {
-      "raw": 1713,
+      "raw": 1711,
       "level": "high"
      },
      {
-      "raw": 1772,
+      "raw": 1771,
       "level": "xhigh"
      }
     ]
    },
    "Arena Agent: overall score": {
-    "raw": 0.18,
+    "raw": 0.175,
     "unit": "IPS score",
     "level": "max",
     "variants": [
      {
-      "raw": 0.09,
+      "raw": 0.111,
       "level": "high"
      },
      {
-      "raw": 0.18,
+      "raw": 0.175,
       "level": "max"
      }
     ]
    },
    "Arena Agent: bash reliability": {
-    "raw": 0.12,
+    "raw": 0.119,
     "unit": "IPS score",
     "level": "max",
     "variants": [
      {
-      "raw": 0.049,
+      "raw": 0.048,
       "level": "high"
      },
      {
-      "raw": 0.12,
+      "raw": 0.119,
       "level": "max"
      }
     ]
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.138,
+    "raw": 0.131,
     "unit": "IPS score",
     "level": "max",
     "variants": [
      {
-      "raw": 0.054,
+      "raw": 0.059,
       "level": "high"
      },
      {
-      "raw": 0.138,
+      "raw": 0.131,
       "level": "max"
      }
     ]
    },
    "Arena Agent: Steerability": {
-    "raw": 0.138,
+    "raw": 0.136,
     "unit": "IPS score",
     "level": "max",
     "variants": [
      {
-      "raw": 0.093,
+      "raw": 0.095,
       "level": "high"
      },
      {
-      "raw": 0.138,
+      "raw": 0.136,
       "level": "max"
      }
     ]
@@ -10557,27 +10509,27 @@
     "level": "high"
    },
    "Arena WebDev": {
-    "raw": 1593,
+    "raw": 1595,
     "unit": "Arena score",
     "level": "high"
    },
    "Arena Agent: overall score": {
-    "raw": 0.002,
+    "raw": -0.004,
     "unit": "IPS score",
     "level": "high"
    },
    "Arena Agent: bash reliability": {
-    "raw": 0.055,
+    "raw": 0.051,
     "unit": "IPS score",
     "level": "high"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.002,
+    "raw": -0.004,
     "unit": "IPS score",
     "level": "high"
    },
    "Arena Agent: Steerability": {
-    "raw": 0.012,
+    "raw": 0.003,
     "unit": "IPS score",
     "level": "high"
    },
@@ -10636,27 +10588,27 @@
     "level": "max"
    },
    "Arena WebDev": {
-    "raw": 1752,
+    "raw": 1754,
     "unit": "Arena score",
     "level": "max"
    },
    "Arena Agent: overall score": {
-    "raw": 0.114,
+    "raw": 0.067,
     "unit": "IPS score",
     "level": "max"
    },
    "Arena Agent: bash reliability": {
-    "raw": 0.004,
+    "raw": 0.011,
     "unit": "IPS score",
     "level": "max"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.097,
+    "raw": 0.051,
     "unit": "IPS score",
     "level": "max"
    },
    "Arena Agent: Steerability": {
-    "raw": 0.116,
+    "raw": 0.064,
     "unit": "IPS score",
     "level": "max"
    },
@@ -10709,6 +10661,36 @@
    }
   },
   "gpt-6.3-astra": {
+   "Terminal-Bench 4.0": {
+    "raw": 68.2,
+    "unit": "%",
+    "level": "max"
+   },
+   "Arena WebDev": {
+    "raw": 1951,
+    "unit": "Arena score",
+    "level": "max"
+   },
+   "Arena Agent: overall score": {
+    "raw": 0.284,
+    "unit": "IPS score",
+    "level": "max"
+   },
+   "Arena Agent: bash reliability": {
+    "raw": 0.048,
+    "unit": "IPS score",
+    "level": "max"
+   },
+   "Arena Agent: Task Completion": {
+    "raw": 0.186,
+    "unit": "IPS score",
+    "level": "max"
+   },
+   "Arena Agent: Steerability": {
+    "raw": 0.175,
+    "unit": "IPS score",
+    "level": "max"
+   },
    "Artificial Analysis Intelligence Index v5": {
     "raw": 64.0,
     "unit": "index",
@@ -10735,6 +10717,11 @@
       "level": "max"
      }
     ]
+   },
+   "OpenRouter prices": {
+    "raw": 16.0,
+    "unit": "$/M tokens",
+    "level": null
    }
   },
   "gemini-4-carbon": {
@@ -10754,22 +10741,22 @@
     "level": "high"
    },
    "Arena Agent: overall score": {
-    "raw": 0.204,
+    "raw": 0.207,
     "unit": "IPS score",
     "level": "high"
    },
    "Arena Agent: bash reliability": {
-    "raw": -0.064,
+    "raw": -0.062,
     "unit": "IPS score",
     "level": "high"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.17,
+    "raw": 0.177,
     "unit": "IPS score",
     "level": "high"
    },
    "Arena Agent: Steerability": {
-    "raw": 0.167,
+    "raw": 0.16,
     "unit": "IPS score",
     "level": "high"
    },
@@ -10815,27 +10802,27 @@
     "level": "xhigh"
    },
    "Arena WebDev": {
-    "raw": 1641,
+    "raw": 1640,
     "unit": "Arena score",
     "level": "xhigh"
    },
    "Arena Agent: overall score": {
-    "raw": 0.015,
+    "raw": 0.02,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: bash reliability": {
-    "raw": 0.077,
+    "raw": 0.076,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.043,
+    "raw": 0.048,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Steerability": {
-    "raw": -0.045,
+    "raw": -0.039,
     "unit": "IPS score",
     "level": "xhigh"
    },
@@ -10891,22 +10878,22 @@
     "level": "high"
    },
    "Arena Agent: overall score": {
-    "raw": -0.0,
+    "raw": 0.002,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: bash reliability": {
-    "raw": 0.088,
+    "raw": 0.091,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.001,
+    "raw": 0.009,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Steerability": {
-    "raw": -0.022,
+    "raw": -0.021,
     "unit": "IPS score",
     "level": "xhigh"
    },
@@ -10948,7 +10935,7 @@
     "level": null
    },
    "Arena WebDev": {
-    "raw": 1552,
+    "raw": 1553,
     "unit": "Arena score",
     "level": null
    },
@@ -10995,22 +10982,22 @@
     "level": "xhigh"
    },
    "Arena Agent: overall score": {
-    "raw": 0.162,
+    "raw": 0.165,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: bash reliability": {
-    "raw": -0.055,
+    "raw": -0.048,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.142,
+    "raw": 0.148,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Steerability": {
-    "raw": 0.135,
+    "raw": 0.125,
     "unit": "IPS score",
     "level": "xhigh"
    },
@@ -11065,27 +11052,27 @@
     "level": "high"
    },
    "Arena WebDev": {
-    "raw": 1759,
+    "raw": 1757,
     "unit": "Arena score",
     "level": "xhigh"
    },
    "Arena Agent: overall score": {
-    "raw": 0.213,
+    "raw": 0.217,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: bash reliability": {
-    "raw": -0.067,
+    "raw": -0.068,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Task Completion": {
-    "raw": 0.181,
+    "raw": 0.196,
     "unit": "IPS score",
     "level": "xhigh"
    },
    "Arena Agent: Steerability": {
-    "raw": 0.172,
+    "raw": 0.168,
     "unit": "IPS score",
     "level": "xhigh"
    },
@@ -11219,11 +11206,10 @@
      "name": "GPT-6.3 Astra",
      "org": "OpenAI",
      "ranked": true,
-     "inherited_from": "GPT-6.2 Astra",
      "points": [
       {
        "level": "max",
-       "raw": 62.1
+       "raw": 68.2
       }
      ]
     },
@@ -11509,7 +11495,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 1818
+       "raw": 1817
       }
      ]
     },
@@ -11533,11 +11519,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 1713
+       "raw": 1711
       },
       {
        "level": "xhigh",
-       "raw": 1772
+       "raw": 1771
       }
      ]
     },
@@ -11549,7 +11535,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 1593
+       "raw": 1595
       }
      ]
     },
@@ -11561,7 +11547,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 1752
+       "raw": 1754
       }
      ]
     },
@@ -11570,11 +11556,10 @@
      "name": "GPT-6.3 Astra",
      "org": "OpenAI",
      "ranked": true,
-     "inherited_from": "GPT-6.2 Astra",
      "points": [
       {
        "level": "max",
-       "raw": 1771
+       "raw": 1951
       }
      ]
     },
@@ -11598,7 +11583,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 1641
+       "raw": 1640
       }
      ]
     },
@@ -11622,7 +11607,7 @@
      "points": [
       {
        "level": null,
-       "raw": 1552
+       "raw": 1553
       }
      ]
     },
@@ -11646,7 +11631,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 1759
+       "raw": 1757
       }
      ]
     },
@@ -11658,7 +11643,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 1656
+       "raw": 1657
       },
       {
        "level": "max",
@@ -11674,11 +11659,11 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 1619
+       "raw": 1618
       },
       {
        "level": "max",
-       "raw": 1651
+       "raw": 1652
       }
      ]
     },
@@ -11717,7 +11702,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.334
+       "raw": 0.329
       }
      ]
     },
@@ -11729,11 +11714,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.175
+       "raw": 0.181
       },
       {
        "level": "max",
-       "raw": 0.247
+       "raw": 0.26
       }
      ]
     },
@@ -11745,11 +11730,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.09
+       "raw": 0.111
       },
       {
        "level": "max",
-       "raw": 0.18
+       "raw": 0.175
       }
      ]
     },
@@ -11761,7 +11746,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.002
+       "raw": -0.004
       }
      ]
     },
@@ -11773,7 +11758,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.114
+       "raw": 0.067
       }
      ]
     },
@@ -11782,11 +11767,10 @@
      "name": "GPT-6.3 Astra",
      "org": "OpenAI",
      "ranked": true,
-     "inherited_from": "GPT-6.2 Astra",
      "points": [
       {
        "level": "max",
-       "raw": 0.135
+       "raw": 0.284
       }
      ]
     },
@@ -11798,7 +11782,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.204
+       "raw": 0.207
       }
      ]
     },
@@ -11810,7 +11794,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.015
+       "raw": 0.02
       }
      ]
     },
@@ -11822,7 +11806,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": -0.0
+       "raw": 0.002
       }
      ]
     },
@@ -11834,7 +11818,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.162
+       "raw": 0.165
       }
      ]
     },
@@ -11846,23 +11830,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.213
-      }
-     ]
-    },
-    {
-     "model": null,
-     "name": "GPT-6.1 Sol",
-     "org": null,
-     "ranked": false,
-     "points": [
-      {
-       "level": "medium",
-       "raw": 0.107
-      },
-      {
-       "level": "max",
-       "raw": 0.137
+       "raw": 0.217
       }
      ]
     },
@@ -11874,11 +11842,27 @@
      "points": [
       {
        "level": "medium",
-       "raw": 0.052
+       "raw": 0.057
       },
       {
        "level": "max",
-       "raw": 0.131
+       "raw": 0.135
+      }
+     ]
+    },
+    {
+     "model": null,
+     "name": "GPT-6.1 Sol",
+     "org": null,
+     "ranked": false,
+     "points": [
+      {
+       "level": "medium",
+       "raw": 0.095
+      },
+      {
+       "level": "max",
+       "raw": 0.135
       }
      ]
     },
@@ -11890,15 +11874,15 @@
      "points": [
       {
        "level": "low",
-       "raw": -0.085
+       "raw": -0.092
       },
       {
        "level": "medium",
-       "raw": -0.039
+       "raw": -0.044
       },
       {
        "level": "max",
-       "raw": -0.001
+       "raw": -0.006
       }
      ]
     }
@@ -11921,7 +11905,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.123
+       "raw": 0.124
       }
      ]
     },
@@ -11933,7 +11917,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.104
+       "raw": 0.103
       },
       {
        "level": "max",
@@ -11949,11 +11933,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.049
+       "raw": 0.048
       },
       {
        "level": "max",
-       "raw": 0.12
+       "raw": 0.119
       }
      ]
     },
@@ -11965,7 +11949,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.055
+       "raw": 0.051
       }
      ]
     },
@@ -11977,7 +11961,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.004
+       "raw": 0.011
       }
      ]
     },
@@ -11986,11 +11970,10 @@
      "name": "GPT-6.3 Astra",
      "org": "OpenAI",
      "ranked": true,
-     "inherited_from": "GPT-6.2 Astra",
      "points": [
       {
        "level": "max",
-       "raw": 0.078
+       "raw": 0.048
       }
      ]
     },
@@ -12002,7 +11985,7 @@
      "points": [
       {
        "level": "high",
-       "raw": -0.064
+       "raw": -0.062
       }
      ]
     },
@@ -12014,7 +11997,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.077
+       "raw": 0.076
       }
      ]
     },
@@ -12026,7 +12009,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.088
+       "raw": 0.091
       }
      ]
     },
@@ -12038,7 +12021,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": -0.055
+       "raw": -0.048
       }
      ]
     },
@@ -12050,7 +12033,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": -0.067
+       "raw": -0.068
       }
      ]
     },
@@ -12062,11 +12045,11 @@
      "points": [
       {
        "level": "medium",
-       "raw": 0.104
+       "raw": 0.105
       },
       {
        "level": "max",
-       "raw": 0.122
+       "raw": 0.125
       }
      ]
     },
@@ -12078,15 +12061,15 @@
      "points": [
       {
        "level": "low",
-       "raw": -0.004
+       "raw": -0.011
       },
       {
        "level": "medium",
-       "raw": 0.046
+       "raw": 0.043
       },
       {
        "level": "max",
-       "raw": 0.074
+       "raw": 0.072
       }
      ]
     },
@@ -12098,11 +12081,11 @@
      "points": [
       {
        "level": "medium",
-       "raw": 0.049
+       "raw": 0.053
       },
       {
        "level": "max",
-       "raw": 0.046
+       "raw": 0.054
       }
      ]
     }
@@ -12125,7 +12108,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.222
+       "raw": 0.212
       }
      ]
     },
@@ -12137,11 +12120,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.123
+       "raw": 0.122
       },
       {
        "level": "max",
-       "raw": 0.187
+       "raw": 0.188
       }
      ]
     },
@@ -12153,11 +12136,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.054
+       "raw": 0.059
       },
       {
        "level": "max",
-       "raw": 0.138
+       "raw": 0.131
       }
      ]
     },
@@ -12169,7 +12152,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.002
+       "raw": -0.004
       }
      ]
     },
@@ -12181,7 +12164,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.097
+       "raw": 0.051
       }
      ]
     },
@@ -12190,11 +12173,10 @@
      "name": "GPT-6.3 Astra",
      "org": "OpenAI",
      "ranked": true,
-     "inherited_from": "GPT-6.2 Astra",
      "points": [
       {
        "level": "max",
-       "raw": 0.105
+       "raw": 0.186
       }
      ]
     },
@@ -12206,7 +12188,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.17
+       "raw": 0.177
       }
      ]
     },
@@ -12218,7 +12200,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.043
+       "raw": 0.048
       }
      ]
     },
@@ -12230,7 +12212,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.001
+       "raw": 0.009
       }
      ]
     },
@@ -12242,7 +12224,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.142
+       "raw": 0.148
       }
      ]
     },
@@ -12254,7 +12236,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.181
+       "raw": 0.196
       }
      ]
     },
@@ -12266,11 +12248,11 @@
      "points": [
       {
        "level": "medium",
-       "raw": 0.075
+       "raw": 0.059
       },
       {
        "level": "max",
-       "raw": 0.104
+       "raw": 0.117
       }
      ]
     },
@@ -12282,11 +12264,11 @@
      "points": [
       {
        "level": "medium",
-       "raw": -0.01
+       "raw": -0.003
       },
       {
        "level": "max",
-       "raw": 0.072
+       "raw": 0.097
       }
      ]
     },
@@ -12298,15 +12280,15 @@
      "points": [
       {
        "level": "low",
-       "raw": -0.139
+       "raw": -0.157
       },
       {
        "level": "medium",
-       "raw": -0.069
+       "raw": -0.085
       },
       {
        "level": "max",
-       "raw": -0.013
+       "raw": -0.021
       }
      ]
     }
@@ -12329,7 +12311,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.232
+       "raw": 0.223
       }
      ]
     },
@@ -12341,11 +12323,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.143
+       "raw": 0.141
       },
       {
        "level": "max",
-       "raw": 0.184
+       "raw": 0.185
       }
      ]
     },
@@ -12357,11 +12339,11 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.093
+       "raw": 0.095
       },
       {
        "level": "max",
-       "raw": 0.138
+       "raw": 0.136
       }
      ]
     },
@@ -12373,7 +12355,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.012
+       "raw": 0.003
       }
      ]
     },
@@ -12385,7 +12367,7 @@
      "points": [
       {
        "level": "max",
-       "raw": 0.116
+       "raw": 0.064
       }
      ]
     },
@@ -12394,11 +12376,10 @@
      "name": "GPT-6.3 Astra",
      "org": "OpenAI",
      "ranked": true,
-     "inherited_from": "GPT-6.2 Astra",
      "points": [
       {
        "level": "max",
-       "raw": 0.099
+       "raw": 0.175
       }
      ]
     },
@@ -12410,7 +12391,7 @@
      "points": [
       {
        "level": "high",
-       "raw": 0.167
+       "raw": 0.16
       }
      ]
     },
@@ -12422,7 +12403,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": -0.045
+       "raw": -0.039
       }
      ]
     },
@@ -12434,7 +12415,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": -0.022
+       "raw": -0.021
       }
      ]
     },
@@ -12446,7 +12427,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.135
+       "raw": 0.125
       }
      ]
     },
@@ -12458,7 +12439,7 @@
      "points": [
       {
        "level": "xhigh",
-       "raw": 0.172
+       "raw": 0.168
       }
      ]
     },
@@ -12470,11 +12451,11 @@
      "points": [
       {
        "level": "medium",
-       "raw": 0.101
+       "raw": 0.091
       },
       {
        "level": "max",
-       "raw": 0.127
+       "raw": 0.115
       }
      ]
     },
@@ -12486,11 +12467,11 @@
      "points": [
       {
        "level": "medium",
-       "raw": 0.113
+       "raw": 0.105
       },
       {
        "level": "max",
-       "raw": 0.103
+       "raw": 0.096
       }
      ]
     },
@@ -12502,15 +12483,15 @@
      "points": [
       {
        "level": "low",
-       "raw": -0.031
+       "raw": -0.026
       },
       {
        "level": "medium",
-       "raw": -0.0
+       "raw": -0.004
       },
       {
        "level": "max",
-       "raw": 0.025
+       "raw": 0.021
       }
      ]
     }
