@@ -45,6 +45,6 @@ Only aggregates of our own jobs are published: job counts, success rates, median
 - [Arena Document](https://arena.ai/leaderboard/document): people's votes on answers about PDFs
 - [Arena Text: creative writing](https://arena.ai/leaderboard/text): people's votes on creative writing
 - [Arena Text](https://arena.ai/leaderboard/text): people's votes on all text prompts
-- [Artificial Analysis Intelligence Index v5](https://artificialanalysis.ai/): overall index, per effort level, with cost per task
+- [Artificial Analysis Intelligence Index v5.1](https://artificialanalysis.ai/): overall index, per effort level, with cost per task
 - [Artificial Analysis output speed](https://artificialanalysis.ai/methodology): output tokens per second
 - [OpenRouter prices](https://openrouter.ai/models): list price per token
