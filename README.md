@@ -12,17 +12,17 @@ A weekly routing table for multi-agent work: which coding-agent CLI (Claude Code
 
 ## How the ranking works
 
-`priority = 0.45*public_norm + 0.25*own_success + 0.15*speed_rank + 0.15*cost_rank` (weights public 0.45, own success 0.25, speed 0.15, cost 0.15; every input 0-1).
+`priority = 0.45*public_norm + 0.25*own_success + 0.15*speed_rank + 0.15*cost_rank` (weights public 0.45, own jobs finished without an error 0.25, speed 0.15, cost 0.15; every input 0-1).
 
 - Public: results from public leaderboards for the models each CLI runs, scaled across the candidates; a score measured in another agent's harness counts at 0.8x.
-- Own success: aggregate outcomes of our own dispatched jobs over the last 28 days, with quality from a weekly random sample of jobs graded against their own instructions.
+- Own jobs: the share of our own dispatched jobs that finished without an error over the last 28 days. It does not measure the quality of the work.
 - Speed: median minutes of our own jobs, else a public output-speed figure.
 - Cost: estimated list-price cost per successful job, ranked on a log scale; the $ to $$$$ tier is the model's list price alone.
 - Evidence first: Proven means at least 5 own jobs in the window. An unproven entry ranks above a proven one only with a clearly better public score, never on cost or speed alone, and leads at all only with a public score within 0.05 of the best.
 
 `bench.json` also holds `effort_charts` (each benchmark's published score per model and effort level, as charted on the page) and, per class, `effort_evidence` (the score a board gains between two effort levels, beside our own jobs of one model at two levels, and our jobs per effort level) and `cost_curve` (the Artificial Analysis Intelligence Index against what running it cost per task at API list price, per model and effort level; in no score), with `cost_steps` (what each step up gains and costs), `cost_chart` (the points the chart at the top of the page plots and their frontier, kept in every dated build so an earlier week can be drawn again), `data_dates` (the build date against the range of source snapshot dates), `changes` (first choices that differ from an earlier build) and `method.fields` (what each field means).
 
-Only aggregates of our own jobs are published: job counts, success rates, median minutes and, per effort level, median turns and median output tokens; no prompts, job details, grades or dollar amounts of our jobs.
+Only aggregates of our own jobs are published: job counts, the share that finished without an error, median minutes and, per effort level, median turns and median output tokens; no prompts, job details or dollar amounts of our jobs.
 
 ## Public sources
 
